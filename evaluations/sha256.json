@@ -1,10 +1,22 @@
 {
-  "cases.json": "dfffe7634d80c1d4f4c29bd2a85f89c39ac92daab15773f46c11739f66206ad7",
-  "heldout-cases.json": "4c60bf1c28472a3ee926c620cdf8ffa15e680f8f674c3034e1b12fac559320e1",
-  "regression-cases.json": "2fd7cba637a8e7e38eaa64366dc79dd8cdc623288b273dce8d4682e93bdd8ae7",
-  "with-skill.json": "d8f98ee4acf2c758cb158a1984aff2f412d412a9fc146cf7091a00aed1ec1533",
   "baseline.json": "0db5398039dd1d70028c4c674328304ea375983c6e061148d028d20955383da9",
-  "heldout-with-skill.json": "fd008291aba75c0825be9a134bc4e8e690bc4887229abae036bdbf66be8745df",
+  "blind-pairs.json": "be8afa9c740edfd5805c2820edb344bd6e04a78d08d539725a13de218cbef3d3",
+  "cases.json": "dfffe7634d80c1d4f4c29bd2a85f89c39ac92daab15773f46c11739f66206ad7",
+  "conditions.json": "0b218b5b57667b3aa28a386d84cae9f929c69fa7af69f6df396e1a41dec729a1",
+  "domain-edge-review.json": "a35ffffa6595ef832e78afb6a3e395b427b56f183373e4872a0af2041ca827b6",
+  "final-judgment.json": "e9bc435b8a8327542c5b47e7d475a52eada3f1b47941693fe7f3bf6f1ecf366a",
+  "final-with-skill.json": "315b94c38700c981d5afa9aed4b3a81c690fcb30b1d238d4959cf1ae659e16b9",
   "heldout-baseline.json": "eaee0175082632d6c5e23428a379ad1dcb824ccf4616643270e400edeae96823",
-  "final-with-skill.json": "315b94c38700c981d5afa9aed4b3a81c690fcb30b1d238d4959cf1ae659e16b9"
+  "heldout-cases.json": "4c60bf1c28472a3ee926c620cdf8ffa15e680f8f674c3034e1b12fac559320e1",
+  "heldout-rubric.json": "c8260e58b0b8a41df67cc7ac8e71be2228b07729d199aca6abb82c311d82da8e",
+  "heldout-with-skill.json": "fd008291aba75c0825be9a134bc4e8e690bc4887229abae036bdbf66be8745df",
+  "initial-agent-communication.md": "dfdba226af6b579277fce0a7a4c3a6f5f5b49ddac23627a6d58eac14dfadc284",
+  "initial-skill.md": "178aac38adf1be0927c5e68b60b8d5b0fbab64a91d24e11f4a1eb471c17a5304",
+  "judgment.json": "4961ddd4803a41fdb77aca8fc6112f741dd1a2adcf684aed3cb099f78bfa77e0",
+  "README.md": "74b08d20471ddc9770cb374271a60d7a68be7269ffb9838839a6b4c6535d97f5",
+  "regression-cases.json": "2fd7cba637a8e7e38eaa64366dc79dd8cdc623288b273dce8d4682e93bdd8ae7",
+  "RESULTS.md": "1ed386320a5131dc40e63cb1c22aac1fccb1f7b4457f6fb4d9e44b6ad0befe02",
+  "rubric.json": "cc1aed7b2e669d80f515ec5c6e444e1582d119cb840431326a178e78408768e5",
+  "skill-final.md": "af3ed6c8b6660e224071d8b982e45e164380d89a6b5ff1e3526e2c0e20b45716",
+  "with-skill.json": "d8f98ee4acf2c758cb158a1984aff2f412d412a9fc146cf7091a00aed1ec1533"
 }

@@ -6,15 +6,7 @@ Mojo makes AI answers, product copy, instructions and agent updates clear and di
 
 Use it to tighten a sentence, reorganize a long document, or keep an ongoing agent conversation focused on new information. Mojo preserves useful explanations, material conditions and the context a final answer needs.
 
-## The Problem
-
-You ask an AI for an answer, product text, instructions or a progress update. The reply can repeat itself, hedge and pad, so the point gets buried.
-
-## What This Does About It
-
-Mojo is a skill: a folder of instructions you add to an AI agent. It edits writing so it says what matters. It cuts repetition, needless hedging and cautious padding. It keeps the facts, any warning that changes the meaning, and your voice.
-
-**Example**
+## Before and After
 
 - **Before:** “It is worth noting that this tool is designed to potentially help you group receipts by supplier, though it is not a replacement for your existing bookkeeping process.”
 - **After:** “Group receipts by supplier.”
@@ -23,7 +15,15 @@ Mojo keeps a caution when it affects the meaning or the reader’s decision.
 
 ## Use Mojo
 
-Install the `skills/mojo-language` folder in your Codex skills directory, then ask:
+Run this command with Node.js installed and select your agent when prompted.
+
+```sh
+npx skills add jongos/Mojo --skill mojo-language
+```
+
+To preview the available skills, run `npx skills add jongos/Mojo --list`. For a manual install, copy `skills/mojo-language` into your agent’s skills directory.
+
+Try one of these prompts.
 
 ```text
 Use $mojo-language to tighten this answer and remove unnecessary caveats.
@@ -49,16 +49,6 @@ previous message; keep the final handoff self-contained.
 
 Mojo supports automatic selection for relevant writing tasks. Its skill identifier is `mojo-language`.
 
-## Before and After
-
-For a tool that groups receipts by supplier:
-
-**Before:** “It is worth noting that this tool is designed to potentially help you group receipts by supplier, though it is not a replacement for your existing bookkeeping process.”
-
-**After:** “Group receipts by supplier.”
-
-Mojo keeps qualifications that affect the meaning or the reader’s decision.
-
 ## Explore
 
 - [Skill instructions](skills/mojo-language/SKILL.md)
@@ -68,7 +58,7 @@ Mojo keeps qualifications that affect the meaning or the reader’s decision.
 - [Research and rationale](skills/mojo-language/references/research.md)
 - [Evaluations](evaluations/README.md)
 - [Landing page source](docs/index.html)
-- [Hex Men collection](https://github.com/jongos/Hex-Men)
+- [Roadmap](ROADMAP.md)
 
 For conditions, access rules and numerical bounds, use [meaning-preserving edits](skills/mojo-language/references/meaning-preservation.md).
 

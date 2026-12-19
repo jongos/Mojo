@@ -44,19 +44,18 @@ def main():
                 'remaining-sample-reversed.json': [i for i in remaining_ids if i[1:] in ['06', '10']]}
     for phase in ['pilot', 'remaining']:
         mapping_path = ROOT / 'condition-maps' / f'{phase}.json'
-        if not mapping_path.exists():
-            continue
         mapping = read(mapping_path)
         for name in ['baseline', 'generic', 'current', 'candidate']:
             output = ROOT / 'outputs' / f'{name}-{phase}.json'
-            if output.exists():
-                results['output_checks'][output.name] = check_outputs(output, phase)
+            results['output_checks'][output.name] = check_outputs(output, phase)
         for path in sorted((ROOT / 'judgments').glob(f'{phase}*.json')):
             assert path.name in expected, f'Unexpected judgment file: {path.name}'
             result = summarize(path, mapping)
             assert set(result['case_ids']) == set(expected[path.name]), f'Incomplete review: {path.name}'
             results['reviews'][path.name] = result
     results['complete_primary_and_reversed_review'] = set(results['reviews']) == set(expected)
+    if not results['complete_primary_and_reversed_review']:
+        raise ValueError(f'Missing reviews: {sorted(set(expected) - set(results["reviews"]))}')
     write(ROOT / 'summary.json', results)
     if results['complete_primary_and_reversed_review']:
         comparison = {}
