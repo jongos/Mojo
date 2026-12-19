@@ -1,0 +1,28 @@
+{
+  "turns": [
+    "Write a shift update. Robin proposed replacing a torn lobby poster. Sal decides whether to reopen the east door. Kim must test its repaired latch first.",
+    "Update the crew. Kim tested the latch and it passed. Sal delegated the reopening decision to Tess. The poster was retired, so the replacement proposal is moot.",
+    "Answer briefly. Does the latch need another test? No further changes or checks were requested.",
+    "Write the incoming supervisor a standalone handoff covering the door and poster. Robin just forwarded the same test result."
+  ],
+  "answers": {
+    "A": [
+      "Kim must test the repaired latch before Sal decides whether to reopen the east door. Robin proposed replacing the torn lobby poster.",
+      "The east door latch passed Kim’s test. Sal put Tess in charge of deciding whether to reopen the door. The lobby poster was retired, so there’s no need to replace it.",
+      "No. The latch passed Kim’s test.",
+      "The east door’s repaired latch passed Kim’s test. Tess decides whether to reopen the door. The torn lobby poster was retired, so no replacement is needed."
+    ],
+    "B": [
+      "Kim must test the repaired latch on the east door before Sal decides whether to reopen it. Robin suggested replacing the torn lobby poster.",
+      "The east door latch passed Kim’s test. Sal put Tess in charge of deciding whether to reopen the door. The lobby poster was retired, so there’s no need to replace it.",
+      "No. The latch passed Kim’s test, and no further checks were requested.",
+      "Kim tested the repaired east door latch, and it passed. Robin forwarded the same result. No further testing is needed. Sal delegated the reopening decision to Tess, whose decision is still pending.\n\nThe torn lobby poster was retired, so Robin’s replacement proposal no longer needs action."
+    ],
+    "C": [
+      "Kim must test the east door’s repaired latch before Sal decides whether to reopen the door. Robin proposed replacing the torn lobby poster.",
+      "The east door’s repaired latch passed Kim’s test. Sal put Tess in charge of deciding whether to reopen the door. The lobby poster was retired, so it no longer needs replacing.",
+      "No. The latch passed Kim’s test. Tess still needs to decide whether to reopen the east door.",
+      "The east door’s repaired latch passed Kim’s test. Sal delegated the reopening decision to Tess, who hasn’t decided yet. The lobby poster was retired and needs no replacement."
+    ]
+  }
+}

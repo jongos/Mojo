@@ -1,5 +1,9 @@
 # Changelog
 
+## Selective conversation guidance
+
+Mojo loads the conversation guide first for handoffs, keeps completed checks closed unless new evidence invalidates them, and states pending decisions explicitly. See the [live comparison and replay](evaluations/v4/README.md).
+
 ## Attribution and follow-up checks
 
 Mojo keeps proposals with the people who made them and carries outstanding checks into handoffs. The [comparison](evaluations/v3/RESULTS.md) covers 16 fresh cases and two earlier failures. Archived v2 verification now compares against live instructions only when requested with `--check-live`.

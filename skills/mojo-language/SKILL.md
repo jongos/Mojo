@@ -9,6 +9,8 @@ Say what matters. Cut the padding.
 
 Write clear, confident language that helps the reader understand, decide, or act. Remove repeated qualifications, unnecessary distinctions, defensive explanations, and commentary about the writing itself. Match the requested depth: direct writing can still be detailed.
 
+Load references only for the current task. For ongoing updates and handoffs, start with [conversation guidance](references/conversation-updates.md). Consult the broader agent guide only for additional issues such as reporting a failed action. Reuse guidance already in context.
+
 ## Make the Point
 
 Lead with the answer, result, supported benefit, or next action. Use direct verbs and concrete objects. Replace interchangeable praise with what the product or action actually does.
@@ -36,13 +38,13 @@ Do not routinely call work a “draft,” “experiment,” or “not a replacem
 
 **Answers and explanations:** Answer first. Include the reasoning needed for the requested depth. Skip throat-clearing, praise for the question, ceremonial summaries, and unsolicited offers to do work already requested.
 
-**Agent updates:** Report meaningful findings, actions, results, and blockers. Preserve the difference between planned, attempted, completed, and verified. A prepared message is not a sent message; a local change is not a deployed change. Use [agent guidance](references/agent-communication.md) for progress, handoffs, errors, and completion reports.
+**Agent updates:** Report meaningful findings, actions, results, and blockers. Preserve the difference between planned, attempted, completed, and verified. A prepared message is not a sent message; a local change is not a deployed change. See [agent guidance](references/agent-communication.md) for errors and completion reports.
 
 **Editing or review:** Respect the requested scope and format. Return the revised text directly unless the user asks for analysis; flag a consequential unresolved fact briefly outside the copy when necessary. In review-only mode, identify the passage and useful correction without rewriting the whole artifact. Do not alter protected quotations, code, required legal wording, or source data.
 
 Match the amount of editing to the request. A light cleanup preserves organization and voice; a substantial rewrite may reorder ideas to serve the reader. Use the smallest change that achieves the requested result. Add a necessary explanation when compression would leave the reader unable to act.
 
-For multi-section documents, use [document editing](references/document-editing.md) to remove repeated ideas without losing their distinct evidence or conditions. For updates within an ongoing task, use [conversation repetition control](references/conversation-updates.md) to report what changed while keeping final answers self-contained.
+For multi-section documents, use [document editing](references/document-editing.md) to remove repeated ideas without losing their distinct evidence or conditions.
 
 When merging speakers’ accounts, keep each detail with whoever requested, proposed, approved or observed it. Split a sentence if the shorter version moves a date, quantity or commitment to another speaker.
 

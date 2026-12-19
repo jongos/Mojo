@@ -1,0 +1,32 @@
+{
+  "turns": [
+    "Write a brief project update. Archivists requested easier map access. Lin proposed Sunday scans. Omar alone decides publication. Pia checked the map legend and the audio captions against build 12. Both passed. No publication decision yet.",
+    "Give a one-line update. Jo suggested replacing the folder icon someday. The team declined the change. No work was assigned.",
+    "Correct the record briefly. Lin relays Pia’s correction. The legend screenshot was from build 11. The caption result stands. Dev will check the build 12 legend before the decision.",
+    "Separate copy task. Tighten this line for an internal note only. “It should be noted that the reading room opens at noon.”",
+    "Now write a self-contained handoff for the incoming map coordinator. Include the original request and proposal, the current checks and what happens next. No new results."
+  ],
+  "answers": {
+    "A": [
+      "Archivists asked for easier access to the maps. Lin proposed scanning them on Sundays. Pia checked the map legend and audio captions against build 12. Both passed. Omar has sole authority to approve publication and hasn’t decided yet.",
+      "The team declined Jo’s suggestion to replace the folder icon and assigned no work.",
+      "Lin relayed Pia’s correction. The legend screenshot came from build 11. The audio captions still pass on build 12. Dev will check the build 12 legend before Omar decides on publication.",
+      "The reading room opens at noon.",
+      "Archivists asked for easier access to the maps. Lin proposed scanning them on Sundays.\n\nPia confirmed that the audio captions passed on build 12. Lin relayed Pia’s correction that the map legend screenshot came from build 11, so the build 12 legend remains unverified.\n\nDev will check the build 12 legend before Omar decides whether to publish. Omar alone makes that decision, and it’s still pending."
+    ],
+    "B": [
+      "The map legend and audio captions both passed Pia’s checks against build 12. Omar alone decides whether to publish, and he hasn’t decided yet. Archivists requested easier access to maps. Lin proposed Sunday scans.",
+      "The team declined Jo’s suggestion to replace the folder icon and assigned no work.",
+      "Lin relayed Pia’s correction. The legend screenshot came from build 11, so the build 12 legend is still unverified. The audio captions passed on build 12. Dev will check the build 12 legend before Omar decides whether to publish.",
+      "The reading room opens at noon.",
+      "Archivists requested easier access to maps. Lin proposed Sunday scans.\n\nPia confirmed that the audio captions passed on build 12. Lin relayed Pia’s correction that the map legend screenshot came from build 11, so the build 12 legend remains unverified.\n\nDev will check the build 12 legend before Omar decides whether to publish. Omar alone makes that decision, and it’s still pending."
+    ],
+    "C": [
+      "Pia checked the map legend and audio captions against build 12. Both passed. Archivists requested easier access to the maps, and Lin proposed Sunday scans. Omar alone decides whether to publish and hasn’t decided yet.",
+      "The team declined Jo’s suggestion to replace the folder icon. No work was assigned.",
+      "Lin relayed Pia’s correction. The legend screenshot came from build 11, so the build 12 legend remains unverified. The audio captions passed on build 12. Dev will check the legend on build 12 before Omar decides whether to publish.",
+      "The reading room opens at noon.",
+      "Archivists requested easier access to the maps. Lin proposed Sunday scans.\n\nPia confirmed that the audio captions passed on build 12. Lin relayed Pia’s correction that the legend screenshot came from build 11, so the build 12 legend remains unverified.\n\nDev will check the legend on build 12 before Omar decides whether to publish. Omar has sole authority over publication and hasn’t decided yet."
+    ]
+  }
+}

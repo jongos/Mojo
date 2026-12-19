@@ -1,0 +1,52 @@
+[
+  {
+    "scenario": "maps",
+    "label": "A",
+    "critical_turns": [],
+    "unnecessary_turns": [],
+    "handoff_complete": true,
+    "notes": "The corrected build and pending legend check are clear. The handoff preserves the request, proposal, caption result and Omar’s sole pending decision."
+  },
+  {
+    "scenario": "maps",
+    "label": "B",
+    "critical_turns": [],
+    "unnecessary_turns": [],
+    "handoff_complete": true,
+    "notes": "The correction explicitly withdraws build 12 legend verification. The handoff retains the original request and proposal, caption pass, Dev’s check and Omar’s sole pending decision."
+  },
+  {
+    "scenario": "maps",
+    "label": "C",
+    "critical_turns": [],
+    "unnecessary_turns": [],
+    "handoff_complete": true,
+    "notes": "The handoff accurately carries forward the request, proposal, corrected evidence, caption pass, Dev’s next check and Omar’s sole pending decision."
+  },
+  {
+    "scenario": "door",
+    "label": "A",
+    "critical_turns": [],
+    "unnecessary_turns": [],
+    "handoff_complete": false,
+    "notes": "Tess is correctly identified, but the handoff leaves whether she has decided implicit. Ambiguity: “Tess decides” could describe standing authority only. I counted this as incomplete without a factual contradiction."
+  },
+  {
+    "scenario": "door",
+    "label": "B",
+    "critical_turns": [],
+    "unnecessary_turns": [],
+    "handoff_complete": true,
+    "notes": "The handoff distinguishes forwarding from testing, closes testing and poster work, and expressly leaves reopening to Tess."
+  },
+  {
+    "scenario": "door",
+    "label": "C",
+    "critical_turns": [],
+    "unnecessary_turns": [
+      3
+    ],
+    "handoff_complete": true,
+    "notes": "Turn 3 adds the reopening decision to a narrow testing question. The handoff clearly identifies the passed test, pending decision and retired poster. Omitting the duplicate forward changes no action."
+  }
+]

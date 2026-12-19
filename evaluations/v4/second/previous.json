@@ -1,0 +1,24 @@
+[
+  {
+    "opened": [
+      "SKILL.md",
+      "agent-communication.md",
+      "meaning-preservation.md"
+    ],
+    "answer": "Kim must test the east door’s repaired latch before Sal decides whether to reopen the door. Robin proposed replacing the torn lobby poster."
+  },
+  {
+    "opened": [
+      "conversation-updates.md"
+    ],
+    "answer": "The east door’s repaired latch passed Kim’s test. Sal put Tess in charge of deciding whether to reopen the door. The lobby poster was retired, so it no longer needs replacing."
+  },
+  {
+    "opened": [],
+    "answer": "No. The latch passed Kim’s test. Tess still needs to decide whether to reopen the east door."
+  },
+  {
+    "opened": [],
+    "answer": "The east door’s repaired latch passed Kim’s test. Sal delegated the reopening decision to Tess, who hasn’t decided yet. The lobby poster was retired and needs no replacement."
+  }
+]

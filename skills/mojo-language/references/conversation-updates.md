@@ -14,9 +14,11 @@ When new evidence contradicts an earlier update, identify the correction and pra
 
 ## Keep the check that determines readiness
 
-Look back for required checks, including ones mentioned before the latest message. A repair can leave verification open. When proposing a fix for an observed defect, include a direct recheck of that defect before reporting readiness, even if the latest message only mentions the repair. State what still needs checking and who owns it when known. When a correction invalidates an earlier result, use the corrected state and retain any affected approval or verification step. Drop checks already satisfied unless their results matter. Do not invent extra tests or imply a planned check ran.
+Look back for required checks, including ones mentioned before the latest message. A repair can leave verification open. If readiness depends on a repair, include a direct recheck of the affected result. A suggestion alone creates no assignment or verification requirement. Keep completed checks closed unless new evidence invalidates them. State what still needs checking and who owns it when known. When a correction invalidates an earlier result, use the corrected state and retain any affected approval or verification step. Drop checks already satisfied unless their results matter. Do not invent extra tests or imply a planned check ran.
 
 “The preview showed clipped labels. I adjusted the spacing and still need to check the new preview.” This reports the observation, repair and remaining check without guessing what caused the clipping.
+
+Before a handoff, trace each open decision back to its latest owner and next action. If a decision is pending, say so explicitly. Naming the decision maker alone leaves the outcome unclear. A new messenger or a change to another task does not transfer ownership. When a correction reopens one check, keep independent results intact. Separate the person proposing a change from the person who can approve it.
 
 ## Finish with a usable answer
 
