@@ -4,6 +4,7 @@ from harness import ROOT, read, write, text_hash, cases, verify_hashes, check_ou
 from summarize import DIMENSIONS
 
 FOLLOWUP = ROOT / 'followup'
+CHECK_LIVE = False
 
 
 def inventory_at(path):
@@ -17,7 +18,7 @@ def verify_instructions():
     assert set(inventory) == {p.relative_to(FOLLOWUP).as_posix() for p in paths}
     for name, expected in inventory.items():
         assert text_hash(FOLLOWUP / name) == expected
-        if FOLLOWUP.name == 'final-revision':
+        if FOLLOWUP.name == 'final-revision' and CHECK_LIVE:
             live = ROOT.parent.parent / 'skills/mojo-language' / (FOLLOWUP / name).relative_to(FOLLOWUP / 'skill')
             assert text_hash(live) == expected, f'Shipped instructions differ: {live}'
 
@@ -96,7 +97,11 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=['prepare', 'verify', 'review', 'summarize'])
     parser.add_argument('--run', choices=['followup', 'final-revision'], default='followup')
+    parser.add_argument('--check-live', action='store_true', help='Also compare the archived final revision to the installed repository skill')
     args = parser.parse_args()
+    if args.check_live and args.run != 'final-revision':
+        parser.error('--check-live requires --run final-revision')
+    CHECK_LIVE = args.check_live
     FOLLOWUP = ROOT / args.run
     command = args.command
     {'prepare': prepare, 'verify': verify_inputs, 'review': review, 'summarize': summarize}[command]()

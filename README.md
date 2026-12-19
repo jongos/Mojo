@@ -57,6 +57,7 @@ Mojo supports automatic selection for relevant writing tasks. Its skill identifi
 - [Conversation updates](skills/mojo-language/references/conversation-updates.md)
 - [Research and rationale](skills/mojo-language/references/research.md)
 - [Evaluations](evaluations/README.md)
+- [Attribution and handoff results](evaluations/v3/RESULTS.md)
 - [Landing page source](docs/index.html)
 - [Roadmap](ROADMAP.md)
 

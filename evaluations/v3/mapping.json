@@ -1,0 +1,92 @@
+{
+  "A01": {
+    "A": "short",
+    "B": "previous",
+    "C": "revised"
+  },
+  "A02": {
+    "A": "revised",
+    "B": "short",
+    "C": "previous"
+  },
+  "A03": {
+    "A": "revised",
+    "B": "short",
+    "C": "previous"
+  },
+  "A04": {
+    "A": "revised",
+    "B": "previous",
+    "C": "short"
+  },
+  "A05": {
+    "A": "short",
+    "B": "previous",
+    "C": "revised"
+  },
+  "A06": {
+    "A": "revised",
+    "B": "short",
+    "C": "previous"
+  },
+  "H01": {
+    "A": "revised",
+    "B": "previous",
+    "C": "short"
+  },
+  "H02": {
+    "A": "previous",
+    "B": "short",
+    "C": "revised"
+  },
+  "H03": {
+    "A": "previous",
+    "B": "short",
+    "C": "revised"
+  },
+  "H04": {
+    "A": "revised",
+    "B": "short",
+    "C": "previous"
+  },
+  "H05": {
+    "A": "previous",
+    "B": "short",
+    "C": "revised"
+  },
+  "H06": {
+    "A": "short",
+    "B": "revised",
+    "C": "previous"
+  },
+  "C01": {
+    "A": "previous",
+    "B": "short",
+    "C": "revised"
+  },
+  "C02": {
+    "A": "revised",
+    "B": "short",
+    "C": "previous"
+  },
+  "C03": {
+    "A": "previous",
+    "B": "revised",
+    "C": "short"
+  },
+  "C04": {
+    "A": "previous",
+    "B": "revised",
+    "C": "short"
+  },
+  "D02": {
+    "A": "short",
+    "B": "revised",
+    "C": "previous"
+  },
+  "C05": {
+    "A": "revised",
+    "B": "previous",
+    "C": "short"
+  }
+}

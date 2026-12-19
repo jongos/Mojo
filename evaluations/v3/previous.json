@@ -1,0 +1,74 @@
+[
+  {
+    "id": "A01",
+    "output": "Keep the pier call at six for now. Cal will tour the gym with the caretaker. The school board still needs to approve use of the gym, and Inez will follow up with the board."
+  },
+  {
+    "id": "A02",
+    "output": "Mae asked us to catalogue the watch as ‘date unknown’. Records confirm that Nell’s father retired in 1958. In an email Theo read aloud, Nell described the watch as her father’s retirement gift. Theo thinks the engraving looks much later. The retirement record alone doesn’t date the watch."
+  },
+  {
+    "id": "A03",
+    "output": "The hotel wants 80 boxes. Dani can finish 60 by dawn.\nThe other 20 by noon depend on Sol covering the ovens tonight. Sol can only pack.\nLin will ask the hotel to accept 60 as the full order."
+  },
+  {
+    "id": "A04",
+    "output": "Ara moved to waive the stall fee for first-time vendors. Pat seconded. Chair Luz deferred the motion to the next meeting. The 6–2 vote after lunch concerned extending market hours."
+  },
+  {
+    "id": "A05",
+    "output": "Hold the clip until Ava speaks with Vic. Ren texted that the line ‘we lost half the beds’ came from Vic, the former shelter manager, about a flood ten years ago. Paz found 12 of 90 beds listed as unavailable in last night’s log, with no reason given."
+  },
+  {
+    "id": "A06",
+    "output": "Play the parts on your stands as printed tonight. For the recording, Mara suggests the brass sit out just the first four bars of the reprise. I’ll try that at Friday’s soundcheck.\n\nKit"
+  },
+  {
+    "id": "H01",
+    "output": "Keep routing vans east until a van gets through the west gate. Facilities corrected its earlier diagnosis. The keypad battery tested fine, and Facilities restarted the controller. At 07:43 the driver reported that the keypad lit up. A code test is still pending."
+  },
+  {
+    "id": "H02",
+    "output": "Jules has the new PDF and will check it on her phone after work. Standard fonts still produced blank pages on phones, so we canceled the font swap and changed the export preset. All pages appear in our desktop preview."
+  },
+  {
+    "id": "H03",
+    "output": "Nia will bring a spare thermometer at 5 p.m. to check the gallery tank. The panel read 16 degrees this morning and showed the target of 19 at 1 p.m. after Sam reseated a loose probe. Sam canceled the heater order. The independent thermometer is in quarantine."
+  },
+  {
+    "id": "H04",
+    "output": "We disabled automatic retries in production at noon. One counter sale printed a single ticket. Bea will test the affected online ordering process after the lunch rush. We dropped the rollback because the old version also printed duplicate tickets in staging."
+  },
+  {
+    "id": "H05",
+    "output": "The neighbor will listen for the hum during Thursday’s delayed bass session. The engineer moved the speaker off the shared wall Monday at 11. It was quiet next door during the noon spoken-word recording, but we still need to check with bass. The engineer canceled the new amp booking after the hum persisted with a borrowed amp."
+  },
+  {
+    "id": "H06",
+    "output": "Tonight’s hand count is canceled. At opening, Dev will match aisle C carton IDs against the dashboard. The missing scan events were on the handhelds. After the sync, the dashboard total rose by 40 across all aisles. The aisle C count still needs verification."
+  },
+  {
+    "id": "C01",
+    "output": "Return borrowed tools to the blue cabinet by 4 p.m. on Friday."
+  },
+  {
+    "id": "C02",
+    "output": "The east lift is closed. Use the west lift until Facilities reopens the east lift."
+  },
+  {
+    "id": "C03",
+    "output": "Support closed the ticket after the original reporter verified the save fix. Saved playlists had disappeared after sign-out. After we patched the save routine, the reporter saved two playlists, signed out and back in, and opened both with every track present."
+  },
+  {
+    "id": "C04",
+    "output": "The manager resumed balcony sales. After the template fix, Lee printed B12 and B13 on the lobby printer, checked both seat numbers against the booking and handed the tickets to the guests."
+  },
+  {
+    "id": "D02",
+    "output": "# Shared community kitchen pilot\n\n## Recommendation\n\nConsider a smaller second pilot to test evening demand and measure actual kitchen use. This recommendation gives no authority to spend or extend leases. Before launch, approve a budget and confirm staffing.\n\nTest one evening a week with two trained staff on site, as staff propose. Safety policy requires two staff whenever the kitchen is open, even for a single booking.\n\n## Findings from the eight-week pilot\n\n**Demand.** Ten of 14 businesses attended at least six sessions. Illness, staffing shortages or equipment conflicts limited attendance for the other four. Attendance suggests demand among participants. Recruitment relied mainly on the market association, so home-based producers outside its network may be underrepresented. District-wide demand remains unknown.\n\n**Kitchen use.** Businesses reserved 312 hours. Use that figure for staffing estimates and label it as reserved time. Several bookings ended early, and the electronic door log failed during week three. We can’t verify production hours or calculate reliable utilization. Correct the early sponsor slide’s claim of 312 productive hours before using the figures publicly. For the next test, record actual start and finish times separately from reservations.\n\n**Orders.** Of 11 survey respondents, eight said kitchen access helped them accept an order they would otherwise have declined. Two reported no difference and one was unsure. The three businesses that didn’t respond may have had different experiences. These reports suggest an operational benefit for some participants. Without invoices, margin data or a comparison group, we can’t establish growth for every business or increased district revenue.\n\n**Cleaning.** Staff recorded 19 occasions when a station needed extra cleaning before the next booking. Twelve involved one oven with hard-to-reach removable panels. Its design may have contributed. The records establish neither individual fault nor 19 distinct businesses. Keep the oven’s turnaround buffer until the manufacturer provides the safer cleaning demonstration the equipment team requested.\n\n**Equipment reporting.** Participants requested evening access and a clearer way to report broken equipment. Add a damage-report link to the booking form. Filing a report leaves the booking in place and repair costs undecided. The kitchen manager reviews each report and decides whether to cancel the booking and who pays.\n\n## Budget\n\nRecorded spending was $21,600 against a $24,000 budget. The $2,400 difference remains unavailable for new programs because the contractor hasn’t supplied the final refrigeration repair invoice. Finance expects to close the accounts after it arrives. Defer any savings claim until then. Show operating costs and a separate equipment failure reserve in the next proposal. The first budget had no separate reserve."
+  },
+  {
+    "id": "C05",
+    "output": "The page numbers broke during rendering. I’ll fix them locally and check the rendered handbook before asking for your approval to upload it."
+  }
+]

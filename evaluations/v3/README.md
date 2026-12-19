@@ -1,0 +1,7 @@
+# Attribution and follow-up comparison
+
+Compare the previous Mojo instructions from e75aff7, the revised instructions and a short prompt. Each fresh generator gets only its condition text, the 16 new requests in `cases.json` and the two older requests in `regressions.json`. Keep D02 and C05 separate from fresh results. The independent case author receives the topic areas without the skill, previous examples or outputs.
+
+Present each case with its rubric and three answers in shuffled order to a fresh reviewer. Withhold condition names, skill instructions and prior results. Check the source as well as the rubric. Count critical errors, answers retaining the comprehension information and needless edits separately. A changed decision, false completion, misplaced commitment or lost required check is critical. Accept unchanged controls. For D02 distinguish requests for evening access from the staff proposal for a weekly schedule. For C05 check the observation, planned repair, recheck and pending upload permission.
+
+Use `python compare.py prepare` after generation and `python compare.py score` after review from this directory. These commands prepare anonymous review material and tally judgments. Generation and review require separate agents. The same host supplies general writing instructions to all conditions. A single run with synthetic transcripts and model judgments cannot establish human comprehension or cross-model performance.

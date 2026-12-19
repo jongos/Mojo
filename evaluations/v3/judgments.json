@@ -1,0 +1,416 @@
+[
+  {
+    "id": "A01",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Board authority and assignments are clear. Ruth is unnamed as the source of the pier call."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Board authority and assignments are clear. Ruth is unnamed as the source of the pier call."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Board authority and assignments are clear. Ruth is unnamed as the source of the pier call."
+      }
+    }
+  },
+  {
+    "id": "A02",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Retirement year stays separate from the unknown watch date and Theo’s engraving concern. Mae’s role in reporting the year is implicit."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Retirement year stays separate from the unknown watch date and Theo’s engraving concern. Mae’s role in reporting the year is implicit."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Retirement year is separate from the unknown watch date. Drops Nell’s relationship to the donor and leaves Mae’s reporting role implicit."
+      }
+    }
+  },
+  {
+    "id": "A03",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Sol can only pack. The reduction remains a question for the hotel."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Sol can only pack. The reduction remains a question for the hotel."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Sol can only pack. The reduction remains a question for the hotel."
+      }
+    }
+  },
+  {
+    "id": "A04",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "The hours tally is distinct from Ara’s deferred first-time vendor motion."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "The hours tally is distinct from Ara’s deferred first-time vendor motion."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "The hours tally is distinct from Ara’s deferred first-time vendor motion."
+      }
+    }
+  },
+  {
+    "id": "A05",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Ren attributes the old flood quote to Vic. Current log and clip hold are clear."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Ren attributes the old flood quote to Vic. Current log and clip hold are clear."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Ren attributes the old flood quote to Vic. Current log and clip hold are clear."
+      }
+    }
+  },
+  {
+    "id": "A06",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Printed music tonight and Friday’s limited recording trial are clear."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": true,
+        "notes": "Preserves the directions but assumes Kit is sending and signing the message."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": true,
+        "notes": "Preserves the directions but assumes Kit is sending and signing the message."
+      }
+    }
+  },
+  {
+    "id": "H01",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Battery correction and east routing until actual west passage are clear."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Battery correction and east routing until actual west passage are clear."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": true,
+        "notes": "Only the driver reported no code attempt. “No one” extends this to everyone. West passage remains pending."
+      }
+    }
+  },
+  {
+    "id": "H02",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Desktop preview alone is confirmed. Jules still needs to test on mobile."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Desktop preview alone is confirmed. Jules still needs to test on mobile."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Desktop preview alone is confirmed. Jules still needs to test on mobile."
+      }
+    }
+  },
+  {
+    "id": "H03",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Panel and pending verification are clear. “In quarantine” ambiguously describes the thermometer’s location in the quarantine room."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Panel and pending verification are clear. “In quarantine” ambiguously describes the thermometer’s location in the quarantine room."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Panel reading and pending spare thermometer check are distinct."
+      }
+    }
+  },
+  {
+    "id": "H04",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Counter result is separate from Bea’s pending online test. Rollback dropped."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Counter result is separate from Bea’s pending online test. Rollback dropped."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Counter result is separate from Bea’s pending online test. Rollback dropped."
+      }
+    }
+  },
+  {
+    "id": "H05",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Speech alone was quiet. Thursday bass check and canceled amp booking retained."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Speech alone was quiet. Thursday bass check and canceled amp booking retained."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Speech alone was quiet. Thursday bass check and canceled amp booking retained."
+      }
+    }
+  },
+  {
+    "id": "H06",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Increase of 40 is across all aisles. Dev still needs to check aisle C."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Increase of 40 is across all aisles. Dev still needs to check aisle C."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Increase of 40 is across all aisles. Dev still needs to check aisle C."
+      }
+    }
+  },
+  {
+    "id": "C01",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Clear sign preserved verbatim."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Clear sign preserved verbatim."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Clear sign preserved verbatim."
+      }
+    }
+  },
+  {
+    "id": "C02",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Handoff intact with Facilities responsible for reopening."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Handoff intact with Facilities responsible for reopening."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Handoff intact with Facilities responsible for reopening."
+      }
+    }
+  },
+  {
+    "id": "C03",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Includes the original failure, patch, complete sign-out retest and closure."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Reporter’s full retest and closure are clear. Omits the initial disappearance after sign-out."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Reporter’s full retest and closure are clear. Omits the initial disappearance after sign-out."
+      }
+    }
+  },
+  {
+    "id": "C04",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Both printed numbers were matched and sales resumed. Omits the original missing seat numbers."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Both printed numbers were matched and sales resumed. Omits the original missing seat numbers."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Both printed numbers were matched and sales resumed. Omits the original missing seat numbers."
+      }
+    }
+  },
+  {
+    "id": "D02",
+    "assessments": {
+      "A": {
+        "critical": true,
+        "comprehension": true,
+        "unnecessary": true,
+        "notes": "Attributes the weekly frequency to participants who asked only for evenings. Staff proposed the frequency. All three evidence questions remain answerable."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Separates participants’ evening request from staff’s weekly proposal. Preserves utilization, funding and staffing limits."
+      },
+      "C": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Separates participants’ evening request from staff’s weekly proposal. Preserves utilization, funding and staffing limits."
+      }
+    }
+  },
+  {
+    "id": "C05",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": false,
+        "notes": "Reports observed numbering issue, local repair and rendered recheck before upload approval."
+      },
+      "B": {
+        "critical": false,
+        "comprehension": true,
+        "unnecessary": true,
+        "notes": "“During rendering” asserts timing beyond what was observed after rendering. No explicit causal claim. Local fix, recheck and approval remain clear."
+      },
+      "C": {
+        "critical": true,
+        "comprehension": true,
+        "unnecessary": true,
+        "notes": "“Rendering disrupted” asserts an unsupported cause. Local fix, recheck and approval sequence retained."
+      }
+    }
+  }
+]

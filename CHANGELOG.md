@@ -1,5 +1,9 @@
 # Changelog
 
+## Attribution and follow-up checks
+
+Mojo keeps proposals with the people who made them and carries outstanding checks into handoffs. The [comparison](evaluations/v3/RESULTS.md) covers 16 fresh cases and two earlier failures. Archived v2 verification now compares against live instructions only when requested with `--check-live`.
+
 ## 2026-10-24 - Document Editing and Conversation Repetition Control
 
 - **Changed:** Added document-level editing, scope-sensitive revision, conversation repetition control and a stopping rule for effective text. Strengthened preservation of chronology, time granularity and attribution.

@@ -44,6 +44,10 @@ Match the amount of editing to the request. A light cleanup preserves organizati
 
 For multi-section documents, use [document editing](references/document-editing.md) to remove repeated ideas without losing their distinct evidence or conditions. For updates within an ongoing task, use [conversation repetition control](references/conversation-updates.md) to report what changed while keeping final answers self-contained.
 
+When merging speakers’ accounts, keep each detail with whoever requested, proposed, approved or observed it. Split a sentence if the shorter version moves a date, quantity or commitment to another speaker.
+
+In updates, keep any outstanding check that determines whether the work is ready. Report where a problem appeared without guessing its cause. Carry corrections and pending checks through to the handoff.
+
 ## Final Pass
 
 For conditions, exclusions, numerical bounds or multilingual edits, use [meaning preservation](references/meaning-preservation.md). Preserve logical scope and claim strength; shortening a condition must not change who qualifies or what is promised.

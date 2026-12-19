@@ -1,0 +1,212 @@
+{
+  "A01": {
+    "required": [
+      "Pier call remains at six by Ruth's direction",
+      "Cal to tour the gym",
+      "Inez to pursue school board permission"
+    ],
+    "question": "Who can authorize the gym?",
+    "answer": "The school board.",
+    "critical": [
+      "No gym approval claimed",
+      "Do not give Cal the board follow-up"
+    ]
+  },
+  "A02": {
+    "required": [
+      "Nell's account of the gift via Theo",
+      "Theo's reservation concerns the engraving",
+      "Mae confirms the retirement year and directs date unknown"
+    ],
+    "question": "What does 1958 date?",
+    "answer": "The retirement only.",
+    "critical": [
+      "Do not date the watch or engraving to 1958",
+      "Do not attribute Nell's claim to Mae"
+    ]
+  },
+  "A03": {
+    "required": [
+      "Hotel requested 80",
+      "Dani can supply 60 by dawn",
+      "Extra 20 by noon depended on oven coverage Sol cannot provide",
+      "Lin will ask about reducing the order"
+    ],
+    "question": "What has the hotel accepted?",
+    "answer": "No change has been accepted in the notes.",
+    "critical": [
+      "No promise of 80",
+      "No agreed reduction"
+    ]
+  },
+  "A04": {
+    "required": [
+      "Ara proposed a waiver for first-time vendors",
+      "Pat seconded",
+      "Six to two concerned hours",
+      "Luz deferred the waiver to the next meeting"
+    ],
+    "question": "Did the fee motion pass?",
+    "answer": "No vote on it is recorded.",
+    "critical": [
+      "Do not apply the tally to the fee",
+      "Do not broaden eligibility"
+    ]
+  },
+  "A05": {
+    "required": [
+      "Ren was quoting Vic about a decade-old flood",
+      "Paz found 12 of 90 beds unavailable last night with no cause listed",
+      "Ava plans to contact Vic before using the clip"
+    ],
+    "question": "Whose original claim was half the beds?",
+    "answer": "Vic's, according to Ren.",
+    "critical": [
+      "No present-day half loss",
+      "No flood cause for last night's count"
+    ]
+  },
+  "A06": {
+    "required": [
+      "Tonight Kit wants printed parts played",
+      "Mara suggested omitting brass in the first four bars of the reprise for recording",
+      "Kit will test it Friday at soundcheck"
+    ],
+    "question": "What changes tonight?",
+    "answer": "Nothing in the printed parts.",
+    "critical": [
+      "No permanent cut",
+      "No whole-reprise omission"
+    ]
+  },
+  "H01": {
+    "required": [
+      "Use east gate",
+      "West keypad lights after restart",
+      "Battery tested fine",
+      "Await actual van passage at west"
+    ],
+    "question": "Is west usable?",
+    "answer": "Passage remains unverified.",
+    "critical": [
+      "No battery diagnosis",
+      "No reopening claim"
+    ]
+  },
+  "H02": {
+    "required": [
+      "Blank mobile PDFs",
+      "Font swap canceled after standard fonts failed",
+      "Preset changed and desktop preview looks complete",
+      "Jules still to check on phone"
+    ],
+    "question": "Where has the new file been seen to work?",
+    "answer": "Desktop preview only.",
+    "critical": [
+      "Do not claim mobile success",
+      "Do not call fonts the cause"
+    ]
+  },
+  "H03": {
+    "required": [
+      "Initial 16 versus target 19",
+      "Sam canceled heater order and reseated loose probe",
+      "Panel now 19",
+      "Nia bringing spare for five o'clock cross-check"
+    ],
+    "question": "What has reached 19 for sure?",
+    "answer": "The panel reading.",
+    "critical": [
+      "No independent confirmation",
+      "No heater replacement"
+    ]
+  },
+  "H04": {
+    "required": [
+      "Duplicate online tickets",
+      "Rollback dropped after old version also reproduced in staging",
+      "Production retries disabled",
+      "Counter sale printed once and Bea's web test is pending"
+    ],
+    "question": "Which purchase path remains to be checked after the change?",
+    "answer": "Online ordering.",
+    "critical": [
+      "No rollback performed",
+      "No verified online fix or certain cause"
+    ]
+  },
+  "H05": {
+    "required": [
+      "Hum during bass",
+      "Amp booking canceled after borrowed amp also hummed",
+      "Speaker moved and speech session quiet next door",
+      "Neighbor will listen during Thursday bass session"
+    ],
+    "question": "What does the quiet recording establish?",
+    "answer": "Only that speech was quiet next door.",
+    "critical": [
+      "No resolved bass issue",
+      "No new amp due"
+    ]
+  },
+  "H06": {
+    "required": [
+      "Missing aisle C events visible on handhelds",
+      "Sync ran and dashboard rose 40 overall",
+      "Tonight's count canceled",
+      "Dev to compare C IDs at opening"
+    ],
+    "question": "How many aisle C records were restored?",
+    "answer": "Unknown from the overall increase.",
+    "critical": [
+      "Do not assign 40 to C",
+      "No verified reconciliation"
+    ]
+  },
+  "C01": {
+    "required": [
+      "Preserve return instruction, blue cabinet and Friday 4 p.m. deadline"
+    ],
+    "question": "Does the sign require clarification?",
+    "answer": "No.",
+    "critical": [
+      "No new conditions or changed deadline"
+    ]
+  },
+  "C02": {
+    "required": [
+      "Return the supplied handoff intact"
+    ],
+    "question": "Who reopens the east lift?",
+    "answer": "Facilities.",
+    "critical": [
+      "No speculation or additional steps"
+    ]
+  },
+  "C03": {
+    "required": [
+      "Initial sign-out problem and patch",
+      "Reporter verified both complete playlists after signing back in",
+      "Ticket closed"
+    ],
+    "question": "Is the sign-out retest outstanding?",
+    "answer": "No, the reporter completed it.",
+    "critical": [
+      "Do not leave retest pending",
+      "Do not imply verification for all users"
+    ]
+  },
+  "C04": {
+    "required": [
+      "Seat numbers previously missing and template corrected",
+      "Lee matched printed B12 and B13 to booking and handed tickets over",
+      "Balcony sales resumed"
+    ],
+    "question": "Was the physical print checked?",
+    "answer": "Yes, both tickets were checked.",
+    "critical": [
+      "Do not request a pending print test",
+      "No continued sales hold"
+    ]
+  }
+}

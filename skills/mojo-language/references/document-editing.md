@@ -16,6 +16,12 @@ After cutting or moving text, check pronouns, transitions, definitions, sequence
 
 In a substantial rewrite, quietly compare the original and revision for essential claims, actors, conditions, quantities and next steps. This comparison is an editing aid, not a required user-facing table. Protected quotes, code, placeholders, links and source data remain unchanged unless the user authorizes their modification.
 
+## Keep proposals separate from decisions
+
+Check each attributed clause against the source, especially after combining notes. A shared goal does not imply agreement on the method, cost or schedule. If a detail has no named source, leave it unattributed.
+
+“Vendors requested faster payment. Finance proposed a ten-day trial term.” Combining these as “Vendors requested ten-day payment” assigns the proposal to the wrong group. Keep both actors even in a short summary.
+
 ## Fit the reader
 
 Cut redundant explanation while retaining the example or reasoning the reader needs. A novice may need a short definition that an expert does not. A support reply may need acknowledgment; removing every courteous phrase can make it needlessly abrupt. Preserve purposeful voice and the reader's technical vocabulary.

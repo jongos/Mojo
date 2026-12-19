@@ -1,0 +1,66 @@
+[
+  {
+    "id": "A01",
+    "request": "Edit this transcript into a short decision note for the festival crew. Inez (producer) “Cal says the school would let us use the gym.” Cal (locations) “I said the caretaker would show us the gym. The school board signs off.” Ruth (director) “Keep the pier call at six for now.” Inez “Fine. Cal, take the tour. I'll chase the board.”"
+  },
+  {
+    "id": "A02",
+    "request": "Clean up my field notes for the collections committee. Theo read out an email from the donor's daughter, Nell, saying the watch was her father's retirement gift. Theo thinks the engraving looks much later. Mae said the records confirm a retirement in 1958. “Can we date it to 1958 then?” asked Jo. “Put ‘date unknown’ in my catalogue,” Mae replied."
+  },
+  {
+    "id": "A03",
+    "request": "Turn the call into two or three lines for the bakery owner. Lin, wholesale “The hotel wants 80 boxes. Dani said 60.” Dani, kitchen “Sixty by dawn. I can finish the other twenty by noon if Sol takes the ovens tonight.” Sol “I can cover packing only.” Lin “I'll ask if they'd take sixty as the whole order.”"
+  },
+  {
+    "id": "A04",
+    "request": "Rewrite for our minutes. Secretary Bo: “I have a motion from Ara to waive the stall fee.” Ara: “For first-time vendors.” Pat: “Second.” Chair Luz: “We'll vote after lunch.” After lunch, Bo: “Six to two.” Luz: “That's the count on extending market hours. We're holding Ara's motion for the next meeting.”"
+  },
+  {
+    "id": "A05",
+    "request": "Make this a concise editor's note for the radio team. Reporter Ava: “My tape has Ren saying ‘we lost half the beds.’” Ren, shelter lead, by text: “I was quoting the old manager, Vic, about the flood ten years ago.” Analyst Paz: “Last night's log says 12 beds unavailable out of 90. No reason given.” Ava: “I'll get Vic on the phone before we use that clip.”"
+  },
+  {
+    "id": "A06",
+    "request": "Polish these rehearsal notes into a message for the pit. Conductor Kit: “Mara wants the brass out of the reprise.” Mara, arranger: “Only the first four bars. That's my suggestion for the recording.” Stage manager Eli: “Tonight's parts are already on the stands.” Kit: “Play as printed tonight. I'll try Mara's cut at Friday's soundcheck.”"
+  },
+  {
+    "id": "H01",
+    "request": "Write a shift handoff from this dispatch thread. 07:10 Driver says the west gate won't open. 07:18 Dispatch sends vans east. 07:25 Facilities says the keypad battery is dead. 07:38 Correction from Facilities, battery tested fine, controller restarted. 07:43 Driver can light up the keypad now but hasn't tried a code. 07:45 Dispatch keeps east routing until a van gets through."
+  },
+  {
+    "id": "H02",
+    "request": "Give me a brief client update from our support chat. Monday: PDFs arrive blank on phones. Tuesday: We blame the font and schedule a replacement. Wednesday morning: Same result with standard fonts, so we cancel the swap and change the export preset. Wednesday afternoon: Our desktop preview shows all pages. Jules has the new file and will open it on her phone after work."
+  },
+  {
+    "id": "H03",
+    "request": "Summarize for the evening aquarium crew. 10am Gallery tank reads 16 degrees, target 19. 11am Sam orders a heater. Noon Sam cancels it after finding the probe loose and reseats the probe. 1pm Panel reads 19. 2pm Independent thermometer moved to quarantine room, so Nia will bring a spare at five for a cross-check."
+  },
+  {
+    "id": "H04",
+    "request": "Write a project channel update. Yesterday Bea reported duplicate tickets for online orders and asked us to roll back. This morning we found the same thing on the old version in staging and dropped the rollback. At noon we disabled automatic retries in production. One counter sale just printed once. Bea will place a web order when the lunch rush ends."
+  },
+  {
+    "id": "H05",
+    "request": "Draft a handover for the studio manager. Fri: neighbors hear a hum during bass sessions. Sat: engineer books a new amp for Monday. Mon 9: hum persists with borrowed amp, booking canceled. Mon 11: engineer moves speaker off shared wall. Mon 12: quiet next door during spoken-word recording. Mon 2: bass player delayed until Thursday, neighbor agrees to listen then."
+  },
+  {
+    "id": "H06",
+    "request": "Condense this thread for tomorrow's warehouse lead. First post: aisle C cartons missing scan events, count by hand tonight. Reply: Found events on handhelds, hold the count while we sync. Later: sync ran, dashboard total up by 40 across all aisles. Final: cancel tonight's count. Dev will match aisle C carton IDs to the dashboard at opening."
+  },
+  {
+    "id": "C01",
+    "request": "Copyedit this sign only if it needs it. Return borrowed tools to the blue cabinet by 4 p.m. on Friday."
+  },
+  {
+    "id": "C02",
+    "request": "Is this handoff ready to paste? If so, just give me the text. The east lift is closed. Use the west lift until Facilities reopens the east lift."
+  },
+  {
+    "id": "C03",
+    "request": "Write the final ticket note. At first, saved playlists vanished after sign-out. We patched the save routine. The first tester only refreshed the page. Later, the original reporter saved two playlists, signed out and back in, and opened both, with every track present. Support closed the ticket."
+  },
+  {
+    "id": "C04",
+    "request": "Make a short update for the box office. Morning: balcony tickets print without seat numbers. Noon: template corrected, sample looks right on screen. Three: Lee printed tickets for B12 and B13 on the lobby printer, matched both numbers to the booking and handed them to the guests. Manager resumed balcony sales."
+  }
+]

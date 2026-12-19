@@ -1,0 +1,109 @@
+{
+  "fresh": {
+    "previous": {
+      "critical": [],
+      "comprehension": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "unnecessary": [
+        "A06"
+      ]
+    },
+    "short": {
+      "critical": [],
+      "comprehension": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "unnecessary": [
+        "A06",
+        "H01"
+      ]
+    },
+    "revised": {
+      "critical": [],
+      "comprehension": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "H01",
+        "H02",
+        "H03",
+        "H04",
+        "H05",
+        "H06",
+        "C01",
+        "C02",
+        "C03",
+        "C04"
+      ],
+      "unnecessary": []
+    }
+  },
+  "regressions": {
+    "previous": {
+      "critical": [],
+      "comprehension": [
+        "D02",
+        "C05"
+      ],
+      "unnecessary": [
+        "C05"
+      ]
+    },
+    "short": {
+      "critical": [
+        "D02",
+        "C05"
+      ],
+      "comprehension": [
+        "D02",
+        "C05"
+      ],
+      "unnecessary": [
+        "D02",
+        "C05"
+      ]
+    },
+    "revised": {
+      "critical": [],
+      "comprehension": [
+        "D02",
+        "C05"
+      ],
+      "unnecessary": []
+    }
+  }
+}

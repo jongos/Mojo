@@ -2,7 +2,7 @@
 
 Start with [the protocol](protocol.md), [corpus design](design.md) and the executed results in `RESULTS.md`. This directory keeps a new 60-case benchmark separate from the earlier evaluation. The current condition includes the previously added meaning-preservation guidance; it is not the initial published skill.
 
-The original candidate failed a chronology case. Its [first follow-up](followup/README.md) and [final revision](final-revision/README.md) preserve the subsequent instruction changes and regression results separately. The final revision matches the shipped skill; the original condition snapshots intentionally remain unchanged.
+The original candidate failed a chronology case. Its [first follow-up](followup/README.md) and [final revision](final-revision/README.md) preserve the subsequent instruction changes and regression results separately. The final revision records the skill shipped with v2. Later releases can differ.
 
 ## Reproduce
 

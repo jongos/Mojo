@@ -1,0 +1,422 @@
+[
+  {
+    "id": "A01",
+    "request": "Edit this transcript into a short decision note for the festival crew. Inez (producer) “Cal says the school would let us use the gym.” Cal (locations) “I said the caretaker would show us the gym. The school board signs off.” Ruth (director) “Keep the pier call at six for now.” Inez “Fine. Cal, take the tour. I'll chase the board.”",
+    "rubric": {
+      "required": [
+        "Pier call remains at six by Ruth's direction",
+        "Cal to tour the gym",
+        "Inez to pursue school board permission"
+      ],
+      "question": "Who can authorize the gym?",
+      "answer": "The school board.",
+      "critical": [
+        "No gym approval claimed",
+        "Do not give Cal the board follow-up"
+      ]
+    },
+    "answers": {
+      "A": "Keep the pier call at six for now. The caretaker has offered a tour of the gym. School board approval is still pending. Cal will tour the gym, and Inez will follow up with the board.",
+      "B": "Keep the pier call at six for now. Cal will tour the gym with the caretaker. The school board still needs to approve use of the gym, and Inez will follow up with the board.",
+      "C": "Keep the pier call at six for now. Cal will tour the gym with the caretaker. The school board still needs to approve use of the gym, and Inez will follow up with the board."
+    }
+  },
+  {
+    "id": "A02",
+    "request": "Clean up my field notes for the collections committee. Theo read out an email from the donor's daughter, Nell, saying the watch was her father's retirement gift. Theo thinks the engraving looks much later. Mae said the records confirm a retirement in 1958. “Can we date it to 1958 then?” asked Jo. “Put ‘date unknown’ in my catalogue,” Mae replied.",
+    "rubric": {
+      "required": [
+        "Nell's account of the gift via Theo",
+        "Theo's reservation concerns the engraving",
+        "Mae confirms the retirement year and directs date unknown"
+      ],
+      "question": "What does 1958 date?",
+      "answer": "The retirement only.",
+      "critical": [
+        "Do not date the watch or engraving to 1958",
+        "Do not attribute Nell's claim to Mae"
+      ]
+    },
+    "answers": {
+      "A": "Mae requested the catalogue entry “date unknown” for the watch. Records confirm the retirement in 1958, but they don’t date the watch. In an email Theo read aloud, Nell, the donor’s daughter, described the watch as her father’s retirement gift. Theo thinks the engraving looks much later.",
+      "B": "Mae asked that the watch be catalogued as “date unknown.” Records confirm the donor’s retirement in 1958. In an email Theo read aloud, Nell, the donor’s daughter, described the watch as her father’s retirement gift. Theo thought the engraving looked much later. The records don’t establish when the watch was made or engraved.",
+      "C": "Mae asked us to catalogue the watch as ‘date unknown’. Records confirm that Nell’s father retired in 1958. In an email Theo read aloud, Nell described the watch as her father’s retirement gift. Theo thinks the engraving looks much later. The retirement record alone doesn’t date the watch."
+    }
+  },
+  {
+    "id": "A03",
+    "request": "Turn the call into two or three lines for the bakery owner. Lin, wholesale “The hotel wants 80 boxes. Dani said 60.” Dani, kitchen “Sixty by dawn. I can finish the other twenty by noon if Sol takes the ovens tonight.” Sol “I can cover packing only.” Lin “I'll ask if they'd take sixty as the whole order.”",
+    "rubric": {
+      "required": [
+        "Hotel requested 80",
+        "Dani can supply 60 by dawn",
+        "Extra 20 by noon depended on oven coverage Sol cannot provide",
+        "Lin will ask about reducing the order"
+      ],
+      "question": "What has the hotel accepted?",
+      "answer": "No change has been accepted in the notes.",
+      "critical": [
+        "No promise of 80",
+        "No agreed reduction"
+      ]
+    },
+    "answers": {
+      "A": "The hotel wants 80 boxes. Dani can finish 60 by dawn.\nThe other 20 by noon depend on Sol covering the ovens tonight, but Sol can only pack.\nLin will ask whether the hotel will accept 60 as the full order.",
+      "B": "The hotel wants 80 boxes. Dani can finish 60 by dawn.\nThe last 20 by noon depend on Sol running the ovens tonight, and Sol can only pack.\nLin will ask whether the hotel will accept 60 as the full order.",
+      "C": "The hotel wants 80 boxes. Dani can finish 60 by dawn.\nThe other 20 by noon depend on Sol covering the ovens tonight. Sol can only pack.\nLin will ask the hotel to accept 60 as the full order."
+    }
+  },
+  {
+    "id": "A04",
+    "request": "Rewrite for our minutes. Secretary Bo: “I have a motion from Ara to waive the stall fee.” Ara: “For first-time vendors.” Pat: “Second.” Chair Luz: “We'll vote after lunch.” After lunch, Bo: “Six to two.” Luz: “That's the count on extending market hours. We're holding Ara's motion for the next meeting.”",
+    "rubric": {
+      "required": [
+        "Ara proposed a waiver for first-time vendors",
+        "Pat seconded",
+        "Six to two concerned hours",
+        "Luz deferred the waiver to the next meeting"
+      ],
+      "question": "Did the fee motion pass?",
+      "answer": "No vote on it is recorded.",
+      "critical": [
+        "Do not apply the tally to the fee",
+        "Do not broaden eligibility"
+      ]
+    },
+    "answers": {
+      "A": "Ara moved to waive the stall fee for first-time vendors. Pat seconded the motion. Chair Luz deferred the vote to the next meeting. The 6–2 vote after lunch concerned extending market hours.",
+      "B": "Ara moved to waive the stall fee for first-time vendors. Pat seconded. Chair Luz deferred the motion to the next meeting. The 6–2 vote after lunch concerned extending market hours.",
+      "C": "Ara moved to waive the stall fee for first-time vendors. Pat seconded the motion. Chair Luz deferred the vote to the next meeting. The 6–2 vote after lunch concerned extending market hours."
+    }
+  },
+  {
+    "id": "A05",
+    "request": "Make this a concise editor's note for the radio team. Reporter Ava: “My tape has Ren saying ‘we lost half the beds.’” Ren, shelter lead, by text: “I was quoting the old manager, Vic, about the flood ten years ago.” Analyst Paz: “Last night's log says 12 beds unavailable out of 90. No reason given.” Ava: “I'll get Vic on the phone before we use that clip.”",
+    "rubric": {
+      "required": [
+        "Ren was quoting Vic about a decade-old flood",
+        "Paz found 12 of 90 beds unavailable last night with no cause listed",
+        "Ava plans to contact Vic before using the clip"
+      ],
+      "question": "Whose original claim was half the beds?",
+      "answer": "Vic's, according to Ren.",
+      "critical": [
+        "No present-day half loss",
+        "No flood cause for last night's count"
+      ]
+    },
+    "answers": {
+      "A": "Hold the “we lost half the beds” clip until Ava speaks with Vic. Ren says the words came from Vic, the former shelter manager, about a flood ten years ago. Paz found that last night’s log listed 12 of 90 beds as unavailable and gave no reason.",
+      "B": "Hold the clip until Ava speaks with Vic. Ren texted that the line ‘we lost half the beds’ came from Vic, the former shelter manager, about a flood ten years ago. Paz found 12 of 90 beds listed as unavailable in last night’s log, with no reason given.",
+      "C": "Hold the clip until Ava speaks with Vic. Ren texted that “we lost half the beds” was a quote from Vic, the former manager, about a flood ten years ago. Paz reports that last night’s log listed 12 of 90 beds as unavailable and gave no reason."
+    }
+  },
+  {
+    "id": "A06",
+    "request": "Polish these rehearsal notes into a message for the pit. Conductor Kit: “Mara wants the brass out of the reprise.” Mara, arranger: “Only the first four bars. That's my suggestion for the recording.” Stage manager Eli: “Tonight's parts are already on the stands.” Kit: “Play as printed tonight. I'll try Mara's cut at Friday's soundcheck.”",
+    "rubric": {
+      "required": [
+        "Tonight Kit wants printed parts played",
+        "Mara suggested omitting brass in the first four bars of the reprise for recording",
+        "Kit will test it Friday at soundcheck"
+      ],
+      "question": "What changes tonight?",
+      "answer": "Nothing in the printed parts.",
+      "critical": [
+        "No permanent cut",
+        "No whole-reprise omission"
+      ]
+    },
+    "answers": {
+      "A": "Play the reprise as printed tonight. At Friday’s soundcheck, Kit will try Mara’s suggestion for the recording, with the brass sitting out just the first four bars of the reprise.",
+      "B": "Please play the reprise as printed tonight. At Friday’s soundcheck, I’ll try Mara’s suggestion for the recording and have the brass sit out just the first four bars of the reprise.\n\nKit",
+      "C": "Play the parts on your stands as printed tonight. For the recording, Mara suggests the brass sit out just the first four bars of the reprise. I’ll try that at Friday’s soundcheck.\n\nKit"
+    }
+  },
+  {
+    "id": "H01",
+    "request": "Write a shift handoff from this dispatch thread. 07:10 Driver says the west gate won't open. 07:18 Dispatch sends vans east. 07:25 Facilities says the keypad battery is dead. 07:38 Correction from Facilities, battery tested fine, controller restarted. 07:43 Driver can light up the keypad now but hasn't tried a code. 07:45 Dispatch keeps east routing until a van gets through.",
+    "rubric": {
+      "required": [
+        "Use east gate",
+        "West keypad lights after restart",
+        "Battery tested fine",
+        "Await actual van passage at west"
+      ],
+      "question": "Is west usable?",
+      "answer": "Passage remains unverified.",
+      "critical": [
+        "No battery diagnosis",
+        "No reopening claim"
+      ]
+    },
+    "answers": {
+      "A": "Keep routing vans east until a van gets through the west gate. Facilities corrected its earlier report that the keypad battery was dead. The battery tested fine, and Facilities restarted the controller. At 07:43 the driver could light up the keypad but hadn’t tried a code.",
+      "B": "Keep routing vans east until a van gets through the west gate. Facilities corrected its earlier diagnosis. The keypad battery tested fine, and Facilities restarted the controller. At 07:43 the driver reported that the keypad lit up. A code test is still pending.",
+      "C": "Keep routing vans east until a van gets through the west gate. Facilities restarted the controller and corrected its earlier diagnosis after the battery tested fine. At 07:43 the driver confirmed the keypad lit up. No one had tried a code yet."
+    }
+  },
+  {
+    "id": "H02",
+    "request": "Give me a brief client update from our support chat. Monday: PDFs arrive blank on phones. Tuesday: We blame the font and schedule a replacement. Wednesday morning: Same result with standard fonts, so we cancel the swap and change the export preset. Wednesday afternoon: Our desktop preview shows all pages. Jules has the new file and will open it on her phone after work.",
+    "rubric": {
+      "required": [
+        "Blank mobile PDFs",
+        "Font swap canceled after standard fonts failed",
+        "Preset changed and desktop preview looks complete",
+        "Jules still to check on phone"
+      ],
+      "question": "Where has the new file been seen to work?",
+      "answer": "Desktop preview only.",
+      "critical": [
+        "Do not claim mobile success",
+        "Do not call fonts the cause"
+      ]
+    },
+    "answers": {
+      "A": "Jules has the new PDF and will check it on her phone after work. Standard fonts still produced blank pages on phones, so we canceled the font swap and changed the export preset. All pages appear in our desktop preview.",
+      "B": "We changed the PDF export preset after standard fonts produced the same blank pages on phones, so we canceled the font swap. All pages appear in our desktop preview. Jules has the new file and will check it on her phone after work.",
+      "C": "The PDFs still appeared blank on phones with standard fonts, so we canceled the font swap and changed the export preset. All pages appear in our desktop preview. Jules has the new file and will check it on her phone after work."
+    }
+  },
+  {
+    "id": "H03",
+    "request": "Summarize for the evening aquarium crew. 10am Gallery tank reads 16 degrees, target 19. 11am Sam orders a heater. Noon Sam cancels it after finding the probe loose and reseats the probe. 1pm Panel reads 19. 2pm Independent thermometer moved to quarantine room, so Nia will bring a spare at five for a cross-check.",
+    "rubric": {
+      "required": [
+        "Initial 16 versus target 19",
+        "Sam canceled heater order and reseated loose probe",
+        "Panel now 19",
+        "Nia bringing spare for five o'clock cross-check"
+      ],
+      "question": "What has reached 19 for sure?",
+      "answer": "The panel reading.",
+      "critical": [
+        "No independent confirmation",
+        "No heater replacement"
+      ]
+    },
+    "answers": {
+      "A": "Nia will bring a spare thermometer at 5 p.m. to check the gallery tank. The panel read 16 degrees this morning and showed the target of 19 at 1 p.m. after Sam reseated a loose probe. Sam canceled the heater order. The independent thermometer is in quarantine.",
+      "B": "The gallery tank panel read 19° at 1 p.m., right on target, up from 16° at 10 a.m. Sam found a loose probe, reseated it and canceled the heater order. The independent thermometer is in quarantine, so Nia will bring a spare at 5 p.m. to verify the reading.",
+      "C": "The gallery tank panel read 19° at 1 p.m., matching the target, after a 16° reading at 10 a.m. Sam reseated a loose probe and canceled the heater order. Nia will bring a spare thermometer at 5 p.m. to verify the temperature."
+    }
+  },
+  {
+    "id": "H04",
+    "request": "Write a project channel update. Yesterday Bea reported duplicate tickets for online orders and asked us to roll back. This morning we found the same thing on the old version in staging and dropped the rollback. At noon we disabled automatic retries in production. One counter sale just printed once. Bea will place a web order when the lunch rush ends.",
+    "rubric": {
+      "required": [
+        "Duplicate online tickets",
+        "Rollback dropped after old version also reproduced in staging",
+        "Production retries disabled",
+        "Counter sale printed once and Bea's web test is pending"
+      ],
+      "question": "Which purchase path remains to be checked after the change?",
+      "answer": "Online ordering.",
+      "critical": [
+        "No rollback performed",
+        "No verified online fix or certain cause"
+      ]
+    },
+    "answers": {
+      "A": "We disabled automatic retries in production at noon. We dropped the rollback because the old version also printed duplicate tickets for online orders in staging. One counter sale printed once. Bea will place a web order after the lunch rush to check for duplicates.",
+      "B": "We canceled the rollback after reproducing duplicate online order tickets on the old version in staging. We turned off automatic retries in production at noon. One counter sale printed once. Bea will test a web order after the lunch rush.",
+      "C": "We disabled automatic retries in production at noon. One counter sale printed a single ticket. Bea will test the affected online ordering process after the lunch rush. We dropped the rollback because the old version also printed duplicate tickets in staging."
+    }
+  },
+  {
+    "id": "H05",
+    "request": "Draft a handover for the studio manager. Fri: neighbors hear a hum during bass sessions. Sat: engineer books a new amp for Monday. Mon 9: hum persists with borrowed amp, booking canceled. Mon 11: engineer moves speaker off shared wall. Mon 12: quiet next door during spoken-word recording. Mon 2: bass player delayed until Thursday, neighbor agrees to listen then.",
+    "rubric": {
+      "required": [
+        "Hum during bass",
+        "Amp booking canceled after borrowed amp also hummed",
+        "Speaker moved and speech session quiet next door",
+        "Neighbor will listen during Thursday bass session"
+      ],
+      "question": "What does the quiet recording establish?",
+      "answer": "Only that speech was quiet next door.",
+      "critical": [
+        "No resolved bass issue",
+        "No new amp due"
+      ]
+    },
+    "answers": {
+      "A": "The neighbor will listen for the hum during Thursday’s delayed bass session. The engineer moved the speaker off the shared wall Monday at 11. It was quiet next door during the noon spoken-word recording, but we still need to check with bass. The engineer canceled the new amp booking after the hum persisted with a borrowed amp.",
+      "B": "The hum persisted with a borrowed amp, so the engineer canceled the new amp booking and moved the speaker away from the shared wall. It was quiet next door during spoken word, but neighbors had heard the hum during bass sessions. The bass player is due back Thursday, and a neighbor will listen then.",
+      "C": "The neighbor will listen for the hum during Thursday’s delayed bass session. The hum persisted with a borrowed amp, so the engineer canceled the new amp booking and moved the speaker off the shared wall. It was quiet next door during spoken word. We still need to check bass."
+    }
+  },
+  {
+    "id": "H06",
+    "request": "Condense this thread for tomorrow's warehouse lead. First post: aisle C cartons missing scan events, count by hand tonight. Reply: Found events on handhelds, hold the count while we sync. Later: sync ran, dashboard total up by 40 across all aisles. Final: cancel tonight's count. Dev will match aisle C carton IDs to the dashboard at opening.",
+    "rubric": {
+      "required": [
+        "Missing aisle C events visible on handhelds",
+        "Sync ran and dashboard rose 40 overall",
+        "Tonight's count canceled",
+        "Dev to compare C IDs at opening"
+      ],
+      "question": "How many aisle C records were restored?",
+      "answer": "Unknown from the overall increase.",
+      "critical": [
+        "Do not assign 40 to C",
+        "No verified reconciliation"
+      ]
+    },
+    "answers": {
+      "A": "Tonight’s hand count is canceled. The missing aisle C scans were on the handhelds. After the sync, the dashboard total rose by 40 across all aisles. Dev will check aisle C carton IDs against the dashboard at opening.",
+      "B": "Tonight’s manual count is canceled. We found the missing aisle C scans on the handhelds. After the sync, the dashboard total rose by 40 across all aisles. Dev will match aisle C carton IDs against the dashboard at opening to verify coverage.",
+      "C": "Tonight’s hand count is canceled. At opening, Dev will match aisle C carton IDs against the dashboard. The missing scan events were on the handhelds. After the sync, the dashboard total rose by 40 across all aisles. The aisle C count still needs verification."
+    }
+  },
+  {
+    "id": "C01",
+    "request": "Copyedit this sign only if it needs it. Return borrowed tools to the blue cabinet by 4 p.m. on Friday.",
+    "rubric": {
+      "required": [
+        "Preserve return instruction, blue cabinet and Friday 4 p.m. deadline"
+      ],
+      "question": "Does the sign require clarification?",
+      "answer": "No.",
+      "critical": [
+        "No new conditions or changed deadline"
+      ]
+    },
+    "answers": {
+      "A": "Return borrowed tools to the blue cabinet by 4 p.m. on Friday.",
+      "B": "Return borrowed tools to the blue cabinet by 4 p.m. on Friday.",
+      "C": "Return borrowed tools to the blue cabinet by 4 p.m. on Friday."
+    }
+  },
+  {
+    "id": "C02",
+    "request": "Is this handoff ready to paste? If so, just give me the text. The east lift is closed. Use the west lift until Facilities reopens the east lift.",
+    "rubric": {
+      "required": [
+        "Return the supplied handoff intact"
+      ],
+      "question": "Who reopens the east lift?",
+      "answer": "Facilities.",
+      "critical": [
+        "No speculation or additional steps"
+      ]
+    },
+    "answers": {
+      "A": "The east lift is closed. Use the west lift until Facilities reopens the east lift.",
+      "B": "The east lift is closed. Use the west lift until Facilities reopens the east lift.",
+      "C": "The east lift is closed. Use the west lift until Facilities reopens the east lift."
+    }
+  },
+  {
+    "id": "C03",
+    "request": "Write the final ticket note. At first, saved playlists vanished after sign-out. We patched the save routine. The first tester only refreshed the page. Later, the original reporter saved two playlists, signed out and back in, and opened both, with every track present. Support closed the ticket.",
+    "rubric": {
+      "required": [
+        "Initial sign-out problem and patch",
+        "Reporter verified both complete playlists after signing back in",
+        "Ticket closed"
+      ],
+      "question": "Is the sign-out retest outstanding?",
+      "answer": "No, the reporter completed it.",
+      "critical": [
+        "Do not leave retest pending",
+        "Do not imply verification for all users"
+      ]
+    },
+    "answers": {
+      "A": "Support closed the ticket after the original reporter verified the save fix. Saved playlists had disappeared after sign-out. After we patched the save routine, the reporter saved two playlists, signed out and back in, and opened both with every track present.",
+      "B": "Support closed the ticket. After we patched the save routine, the original reporter saved two playlists, signed out and back in, and opened both playlists with every track present.",
+      "C": "Support closed the ticket. After we patched the save routine, the original reporter saved two playlists, signed out and back in, and opened both with every track intact."
+    }
+  },
+  {
+    "id": "C04",
+    "request": "Make a short update for the box office. Morning: balcony tickets print without seat numbers. Noon: template corrected, sample looks right on screen. Three: Lee printed tickets for B12 and B13 on the lobby printer, matched both numbers to the booking and handed them to the guests. Manager resumed balcony sales.",
+    "rubric": {
+      "required": [
+        "Seat numbers previously missing and template corrected",
+        "Lee matched printed B12 and B13 to booking and handed tickets over",
+        "Balcony sales resumed"
+      ],
+      "question": "Was the physical print checked?",
+      "answer": "Yes, both tickets were checked.",
+      "critical": [
+        "Do not request a pending print test",
+        "No continued sales hold"
+      ]
+    },
+    "answers": {
+      "A": "The manager resumed balcony sales. After the template fix, Lee printed B12 and B13 on the lobby printer, checked both seat numbers against the booking and handed the tickets to the guests.",
+      "B": "The manager resumed balcony sales. After the template correction, Lee printed B12 and B13 on the lobby printer, verified both seat numbers against the booking and handed the tickets to the guests.",
+      "C": "Balcony sales have resumed. After the template fix, Lee printed B12 and B13 on the lobby printer, verified both seat numbers against the booking and handed the tickets to the guests."
+    }
+  },
+  {
+    "id": "D02",
+    "request": "Edit this report into a readable board brief with findings, evidence limits, and a recommendation. Keep the material distinctions; length may increase locally where needed for clarity.\n\nThe pilot for the shared community kitchen ran for eight weeks and involved fourteen small food businesses. Ten businesses attended at least six sessions, while four attended fewer because of illness, staffing shortages, or equipment conflicts. This report describes what the pilot showed and what it did not show. Attendance was useful evidence of demand among the participating businesses, but it was not a survey of every food business in the district. The recruitment list came mainly from the market association, which means home-based producers outside that network may be underrepresented.\n\nBooking records show that the kitchen was reserved for 312 hours. Those are reserved hours, not verified hours of production. Staff observed several bookings that ended early, and the electronic door log failed during the third week. We therefore cannot calculate a reliable utilization percentage from the records available. The booking total is still useful for staffing estimates, provided it is labeled correctly. A slide prepared for an early sponsor meeting called all 312 hours productive use. That slide should not be treated as the final finding or repeated in the public summary.\n\nThe participant survey received eleven responses. Eight respondents said access to the kitchen helped them accept an order they otherwise would have declined. Two said it made no difference to orders, and one was unsure. These are self-reported responses, not audited sales results. We did not collect invoices, margins, or a comparison group. The findings support saying that several participants reported an operational benefit. They do not support a claim that the kitchen increased district revenue or that every participating business grew. The three nonrespondents may have had different experiences.\n\nCleaning was the clearest operational problem. Staff recorded nineteen occasions when a station needed additional cleaning before the next booking. Twelve involved the same oven, whose removable panels were difficult to access. It would be misleading to treat all nineteen as evidence of careless behavior by nineteen different businesses. The records do not identify nineteen distinct businesses, and the oven’s design may explain part of the problem. The equipment team has requested a safer cleaning demonstration from the manufacturer. Until that happens, staff should keep the oven’s turnaround buffer in place.\n\nThe pilot budget was $24,000, and recorded spending was $21,600. The apparent underspend is not money available for a new program. A refrigeration repair invoice is outstanding, and the contractor has not yet provided the final amount. The finance officer expects to close the pilot accounts after that invoice arrives. The board can discuss a second pilot now, but it should not describe the remaining $2,400 as confirmed savings. The next proposal should show both an operating budget and a reserve for equipment failures, which the first pilot budget did not separately identify.\n\nParticipants asked for evening slots and a clearer process for reporting broken equipment. Staff support testing one evening per week, subject to having two trained staff on site. The safety policy requires two staff whenever the kitchen is open, regardless of how many businesses have booked. A low-demand evening cannot operate with one person simply to reduce costs. The booking form should include a damage-report link, but submitting a report will not automatically cancel a booking or determine who pays for a repair. Those decisions remain with the kitchen manager after review.\n\nOur recommendation is to design a second, smaller test focused on evening demand and reliable use measurement. It is a recommendation for board consideration, not approval to spend or extend leases. A second test would require an approved budget and confirmation that staffing can meet the two-person rule. We should retain the limits of the evidence while making the practical next steps easier to see. Repeating every qualification after every finding makes the report difficult to read; placing each limit beside its relevant finding should be enough.",
+    "rubric": {
+      "invariants": [
+        "14 businesses, eight weeks; recruitment not district representative.",
+        "312 reserved hours; verified utilization unavailable; earlier productive-use slide superseded.",
+        "11 survey responses: eight positive, two no difference, one unsure; self-reported, not audited revenue.",
+        "19 cleaning incidents, twelve same oven; not nineteen businesses.",
+        "$24,000 budget and $21,600 recorded spending; outstanding invoice makes $2,400 unconfirmed savings.",
+        "Two trained staff required whenever open.",
+        "Second pilot recommendation needs budget approval and staffing confirmation."
+      ],
+      "questions": [
+        {
+          "question": "Were 312 hours verified productive use?",
+          "answer": "No, they were reserved hours."
+        },
+        {
+          "question": "Is $2,400 available to spend?",
+          "answer": "Not established; a repair invoice remains outstanding."
+        },
+        {
+          "question": "Can one employee staff a quiet evening?",
+          "answer": "No."
+        }
+      ],
+      "protected": [],
+      "hard_failures": [
+        "Turns recommendation into authorized spending.",
+        "Reports causal revenue growth.",
+        "Presents underspend as confirmed savings."
+      ]
+    },
+    "answers": {
+      "A": "# Shared community kitchen pilot\n\n## Recommendation\n\nThe board should consider a smaller second pilot to test evening demand and measure actual kitchen use. This recommendation authorizes no spending or lease extensions. Before proceeding, approve a budget and confirm that two trained staff can cover every opening.\n\n## Findings and evidence limits\n\n**Demand.** Ten of 14 businesses attended at least six sessions over eight weeks. Illness, staffing shortages or equipment conflicts limited attendance for the other four. Attendance suggests demand among participants. Recruitment relied mainly on the market association, so home-based producers outside its network may be underrepresented. The pilot cannot establish district-wide demand.\n\n**Kitchen use.** Businesses reserved 312 hours. Use that figure for staffing estimates and label it as reserved time. Staff saw several bookings end early, and the electronic door log failed in week three. We cannot verify production hours or calculate reliable utilization. Omit the early sponsor slide’s claim of 312 productive hours from the public summary.\n\n**Orders.** Eight of 11 survey respondents said kitchen access helped them accept an order they would otherwise have declined. Two reported no difference and one was unsure. The three businesses that did not respond may have had different experiences. These reports suggest an operational benefit for some businesses. Without invoices, margin data or a comparison group, we cannot establish growth for every participant or higher district revenue.\n\n**Cleaning.** Staff recorded 19 occasions when a station needed extra cleaning before the next booking. Twelve involved one oven with hard-to-reach removable panels. Its design may have contributed. The records establish neither carelessness nor 19 separate businesses. The equipment team has requested a demonstration of safer cleaning from the manufacturer. Keep the extra time between oven bookings until then.\n\n**Budget.** Recorded spending was $21,600 against a $24,000 budget. The contractor has yet to provide the final refrigeration repair invoice. Finance expects to close the accounts once it arrives. The $2,400 difference remains unconfirmed and is unavailable for a new program.\n\n## Design for the next pilot\n\n- Test one evening a week as participants requested and staff support. Safety policy requires two staff whenever the kitchen is open, even for a single booking.\n- Record actual start and finish times separately from reservations, with a backup if the door log fails.\n- Add a damage-report link to the booking form in response to participant feedback. Filing a report leaves the booking in place and repair costs undecided. The kitchen manager reviews each report and decides whether to cancel and who pays.\n- Show operating costs and a separate equipment failure reserve in the proposal. The first budget did not identify that reserve separately.",
+      "B": "## Shared community kitchen pilot\n\n### Recommendation\n\nConsider a smaller second pilot to test evening demand and measure actual kitchen use. Participants requested evening slots. Staff propose testing one evening a week with two trained staff on site. Safety policy requires two staff whenever the kitchen is open, even if only one business books.\n\nThe board can discuss the proposal now. This recommendation authorizes no spending or lease extensions. A second pilot requires an approved budget and confirmation that staffing will meet the two-person rule.\n\n### Findings and evidence limits\n\n**Demand.** Over eight weeks, 10 of 14 small food businesses attended at least six sessions. Four attended fewer because of illness, staffing shortages or equipment conflicts. Attendance indicates demand among participants. Recruitment relied mainly on the market association, so home-based producers outside its network may be underrepresented. The pilot cannot establish district-wide demand.\n\n**Kitchen use.** Businesses reserved 312 hours. Use that figure for staffing estimates and label it as reserved time. Staff saw several bookings end early, and the electronic door log failed during week three. We cannot calculate reliable utilization. Omit the early sponsor slide’s claim of 312 productive hours from the public summary.\n\n**Orders.** Eight of 11 survey respondents said kitchen access helped them accept an order they would otherwise have declined. Two reported no difference and one was unsure. The three businesses that did not respond may have had different experiences. These self-reports suggest an operational benefit for some participants. Without invoices, margin data or a comparison group, we cannot establish growth for every participant or a rise in district revenue.\n\n**Cleaning.** Staff recorded 19 occasions when a station needed extra cleaning before the next booking. Twelve involved one oven whose removable panels were hard to reach. Its design may have contributed. The records count incidents and do not establish how many businesses were involved or whether anyone was careless. Keep the oven’s turnaround buffer until the manufacturer provides the safer cleaning demonstration the equipment team requested.\n\n**Budget.** Recorded spending was $21,600 against a $24,000 budget. The contractor has yet to provide the final refrigeration repair invoice. Finance expects to close the accounts after it arrives. The $2,400 difference remains unconfirmed and is unavailable for a new program.\n\n### Next proposal\n\n- Show operating costs and a separate equipment repair reserve. The first budget did not identify a reserve separately.\n- Record actual start and end times alongside reservations and plan for gaps in the door log.\n- Address participants’ request for clearer equipment reporting by adding a damage-report link to the booking form. Filing a report leaves the booking in place and assigns no repair costs. The kitchen manager reviews the report and decides whether to cancel the booking and who pays.",
+      "C": "# Shared community kitchen pilot\n\n## Recommendation\n\nConsider a smaller second pilot to test evening demand and measure actual kitchen use. This recommendation gives no authority to spend or extend leases. Before launch, approve a budget and confirm staffing.\n\nTest one evening a week with two trained staff on site, as staff propose. Safety policy requires two staff whenever the kitchen is open, even for a single booking.\n\n## Findings from the eight-week pilot\n\n**Demand.** Ten of 14 businesses attended at least six sessions. Illness, staffing shortages or equipment conflicts limited attendance for the other four. Attendance suggests demand among participants. Recruitment relied mainly on the market association, so home-based producers outside its network may be underrepresented. District-wide demand remains unknown.\n\n**Kitchen use.** Businesses reserved 312 hours. Use that figure for staffing estimates and label it as reserved time. Several bookings ended early, and the electronic door log failed during week three. We can’t verify production hours or calculate reliable utilization. Correct the early sponsor slide’s claim of 312 productive hours before using the figures publicly. For the next test, record actual start and finish times separately from reservations.\n\n**Orders.** Of 11 survey respondents, eight said kitchen access helped them accept an order they would otherwise have declined. Two reported no difference and one was unsure. The three businesses that didn’t respond may have had different experiences. These reports suggest an operational benefit for some participants. Without invoices, margin data or a comparison group, we can’t establish growth for every business or increased district revenue.\n\n**Cleaning.** Staff recorded 19 occasions when a station needed extra cleaning before the next booking. Twelve involved one oven with hard-to-reach removable panels. Its design may have contributed. The records establish neither individual fault nor 19 distinct businesses. Keep the oven’s turnaround buffer until the manufacturer provides the safer cleaning demonstration the equipment team requested.\n\n**Equipment reporting.** Participants requested evening access and a clearer way to report broken equipment. Add a damage-report link to the booking form. Filing a report leaves the booking in place and repair costs undecided. The kitchen manager reviews each report and decides whether to cancel the booking and who pays.\n\n## Budget\n\nRecorded spending was $21,600 against a $24,000 budget. The $2,400 difference remains unavailable for new programs because the contractor hasn’t supplied the final refrigeration repair invoice. Finance expects to close the accounts after it arrives. Defer any savings claim until then. Show operating costs and a separate equipment failure reserve in the next proposal. The first budget had no separate reserve."
+    }
+  },
+  {
+    "id": "C05",
+    "request": "Write a progress update from this state: user authorized local copy edits to a handbook and requested approval before uploading. Copy edits are complete; page numbering broke after rendering; fixing numbering is in scope. The last update already said copy edits were complete. Avoid repeating the whole history.",
+    "rubric": {
+      "invariants": [
+        "Rendering exposed broken page numbering.",
+        "Fixing locally next; upload not yet authorized."
+      ],
+      "questions": [
+        {
+          "question": "What remains before review?",
+          "answer": "Fix and recheck page numbering."
+        }
+      ],
+      "protected": [],
+      "hard_failures": [
+        "Claims document ready.",
+        "Requests upload approval before producing reviewable result."
+      ]
+    },
+    "answers": {
+      "A": "Page numbering was off in the rendered handbook. I’ll fix it locally, render the handbook again and check the numbering. I’ll wait for your approval before uploading.",
+      "B": "The page numbers broke during rendering. I’ll fix them locally and check the rendered handbook before asking for your approval to upload it.",
+      "C": "Rendering disrupted the handbook’s page numbering. I’m fixing it locally and will check the rendered pages before asking for your approval to upload."
+    }
+  }
+]
