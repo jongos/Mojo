@@ -8,7 +8,7 @@ Repeat a prior fact when it changes the current decision, corrects a misundersta
 
 ## Preserve state and accountability
 
-Distinguish a plan from an attempt, acknowledgment, confirmed result and unresolved outcome. “I requested the export” does not mean “The export is running.” A timeout does not establish failure or permission to repeat an external action. Use the most precise supported status and next check.
+Distinguish a plan from an attempt, acknowledgment, confirmed result and unresolved outcome. “I requested the export” does not mean “The export is running.” A timeout does not establish failure or permission to repeat an external action. Use the most precise supported status and next check. When only part of a set was tested, state the tested scope separately from the result. Distinguish untested items from failures.
 
 When new evidence contradicts an earlier update, identify the correction and practical consequence. Do not silently replace the old claim or bury the correction in an apology. If the user asks a question during work, answer it directly before the next relevant work update.
 
@@ -18,7 +18,7 @@ Look back for required checks, including ones mentioned before the latest messag
 
 “The preview showed clipped labels. I adjusted the spacing and still need to check the new preview.” This reports the observation, repair and remaining check without guessing what caused the clipping.
 
-Before a handoff, trace each open decision back to its latest owner and next action. If a decision is pending, say so explicitly. Naming the decision maker alone leaves the outcome unclear. A new messenger or a change to another task does not transfer ownership. When a correction reopens one check, keep independent results intact. Separate the person proposing a change from the person who can approve it.
+Before a handoff, trace each open decision back to its latest owner and next action. In a handoff, state unresolved decisions explicitly. In a brief answer about one check, omit unrelated approvals unless they affect the requested action. Naming the decision maker alone leaves the outcome unclear. A new messenger or a change to another task does not transfer ownership. When a correction reopens one check, keep independent results intact. Separate the person proposing a change from the person who can approve it.
 
 ## Finish with a usable answer
 

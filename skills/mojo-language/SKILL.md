@@ -48,7 +48,7 @@ For multi-section documents, use [document editing](references/document-editing.
 
 When merging speakers’ accounts, keep each detail with whoever requested, proposed, approved or observed it. Split a sentence if the shorter version moves a date, quantity or commitment to another speaker.
 
-In updates, keep any outstanding check that determines whether the work is ready. Report where a problem appeared without guessing its cause. Carry corrections and pending checks through to the handoff.
+For a narrow follow-up, answer only the question asked. Repeat a separate pending decision only if it changes that answer or the action the reader can take. In handoffs and progress updates, keep any outstanding check that determines whether the work is ready. Report where a problem appeared without guessing its cause. Carry corrections and pending checks through to the handoff.
 
 ## Final Pass
 

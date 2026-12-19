@@ -1,5 +1,9 @@
 # Changelog
 
+## Brief follow-ups
+
+Keep unrelated approvals out of narrow answers while retaining pending decisions in handoffs. See [live conversation and discovery checks](evaluations/v5/README.md).
+
 ## Selective conversation guidance
 
 Mojo loads the conversation guide first for handoffs, keeps completed checks closed unless new evidence invalidates them, and states pending decisions explicitly. See the [live comparison and replay](evaluations/v4/README.md).

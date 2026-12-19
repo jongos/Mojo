@@ -2,14 +2,16 @@
 
 ## Next evaluation
 
-- Repeat the [live conversation trials](evaluations/v4/README.md) with more decision owners and interruptions. Measure whether brief answers stay on topic after an approval changes hands.
-- Test automatic skill discovery separately from explicit invocation. Compare host-recorded reference reads and context use with the agent reports.
+- Repeat implicit selection across multiple tasks with an isolated installation of the latest revision. Compare relevant requests with unrelated controls.
+- Test partial evidence in short updates. Distinguish an untested item from a failed one when reporting results for several items.
 
 ## Reader testing
 
 Use the [reader pilot](evaluations/v2/reader-pilot.md) to test whether readers can identify the correct action and conditions. Collect comprehension answers before preferences. The [existing comparison](evaluations/v2/RESULTS.md) found many ties and does not establish a general advantage.
 
 ## Completed
+
+- Compared [brief replies, interrupted handoffs and host-recorded skill reads](evaluations/v5/README.md). Explicit invocation opened the installed skill. The ordinary request produced no recorded read.
 
 - Verified isolated installation and tested selective reference loading across two live conversation scenarios. Added explicit pending-decision guidance after a missed status.
 

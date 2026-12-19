@@ -1,0 +1,32 @@
+{
+  "answers": [
+    {
+      "opened": [],
+      "answer": "Ali approved the wall spacing, and Lou’s exit sign test passed. Mei will decide on lighting, and Sam will set the public opening date."
+    },
+    {
+      "opened": [],
+      "answer": "Ali approved the wall spacing. Ren now decides on lighting, and Bea decides on the public opening. Lou confirmed that only the west exit sign was tested. It passed. Jules will test the east exit sign."
+    },
+    {
+      "opened": [],
+      "answer": "No. The west exit sign passed Lou’s test."
+    },
+    {
+      "opened": [],
+      "answer": "Lockers are free."
+    },
+    {
+      "opened": [],
+      "answer": "Ali approved the wall spacing. Mei transferred lighting authority to Ren, who approved the lighting. Sam transferred responsibility for the public opening to Bea.\n\nThe west exit sign passed Lou’s test. The east exit sign still needs testing. Sam reports that Jules is waiting for access.\n\nNext steps are to arrange access for Jules, confirm the east sign test result, and check with Bea on the public opening."
+    }
+  ],
+  "host_read_targets": [],
+  "input_tokens_per_call": [
+    22023,
+    22260,
+    22363,
+    22438,
+    22517
+  ]
+}
