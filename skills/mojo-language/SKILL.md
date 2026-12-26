@@ -1,6 +1,6 @@
 ---
 name: mojo-language
-description: Tighten wordy AI answers, edit product copy and documents, remove repeated caveats, or write concise progress updates and handoffs. Use for requests to cut repetition, simplify wording or preserve meaning while shortening prose. Keep facts, necessary uncertainty and the author’s voice.
+description: Tighten wordy AI answers, edit product copy and documents, cut excessive hedging, defensive explanations and unnecessary disclaimers, or write concise progress updates and handoffs. Use for requests to cut repetition, simplify wording or preserve meaning while shortening prose. Keep facts, necessary uncertainty and the author’s voice.
 ---
 
 # Mojo
@@ -48,13 +48,21 @@ For multi-section documents, use [document editing](references/document-editing.
 
 When merging speakers’ accounts, keep each detail with whoever requested, proposed, approved or observed it. Split a sentence if the shorter version moves a date, quantity or commitment to another speaker.
 
-For a narrow follow-up, answer only the question asked. Repeat a separate pending decision only if it changes that answer or the action the reader can take. In handoffs and progress updates, keep any outstanding check that determines whether the work is ready. Report where a problem appeared without guessing its cause. Carry corrections and pending checks through to the handoff.
+For a narrow follow-up, answer only the question asked. For a recap or a new reader, restore the context they need and use the latest corrections. Repeat a separate pending decision only if it changes that answer or the action the reader can take. In handoffs and progress updates, keep any outstanding check that determines whether the work is ready. Report where a problem appeared without guessing its cause. Carry corrections and pending checks through to the handoff.
 
 ## Final Pass
 
 For permissions, conditions, exclusions, numerical bounds or multilingual edits, use [meaning preservation](references/meaning-preservation.md). Preserve logical scope and claim strength; shortening a condition must not change who qualifies or what is promised.
 
-Read the output once for repeated ideas, unnecessary nuance, and self-protective language. Remove sentences that do not help the reader. Check that the revision still says the same supported thing and preserves useful voice. Do not append a Mojo checklist, disclaimer, or editing report to ordinary outputs.
+Check the answer against the source and the conversation.
+
+- Combine sentences that make the same point. Keep distinct evidence and intentional emphasis.
+- Strip stacked hedges down to the uncertainty the evidence supports.
+- Cut excuses. Own mistakes and explain causes when they help the reader act.
+- Drop recaps the reader already knows unless the current request needs them.
+- Remove generic disclaimers. Keep required wording and concrete consequences beside the relevant action.
+
+Do not append a Mojo checklist, disclaimer, or editing report to ordinary outputs.
 
 Stop when the text meets the request. A second pass should correct a remaining problem, not introduce synonyms, new formatting or further compression merely to show an edit. Leave an effective original unchanged.
 

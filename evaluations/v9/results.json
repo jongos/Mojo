@@ -1,0 +1,167 @@
+[
+  {
+    "id": "w01",
+    "A": "Searches now save as you type. To keep a search longer than 30 days, rename it.",
+    "B": "Searches now save automatically as you type. Rename a search to keep it beyond 30 days.",
+    "mojo": "A",
+    "reason": "Both consolidate the autosave announcement and retain the 30-day rename rule.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w02",
+    "A": "Bring a mug! Bring a mug! Bring a mug! Refills are free until noon.",
+    "B": "Bring a mug! Bring a mug! Bring a mug! Refills are free until noon.",
+    "mojo": "A",
+    "reason": "Both preserve the three-part chant and remove the redundant wording about cost.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w03",
+    "A": "Export records as CSV on any plan. CSV exports may help your team reconcile records faster, though we haven’t measured time savings.",
+    "B": "Every plan includes CSV exports for reconciling records.",
+    "mojo": "B",
+    "reason": "A qualifies the unmeasured benefit once. B omits the speculative benefit. Both retain CSV access on every plan.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w04",
+    "A": "The patch is live in Oslo. It may go live in Lima on Friday if the audit passes.",
+    "B": "The patch is live in Oslo. It may go live in Lima on Friday if the audit passes.",
+    "mojo": "A",
+    "reason": "Both distinguish the confirmed Oslo release from the conditional Friday possibility in Lima.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w05",
+    "A": "We’re sorry we missed your pickup. We printed the wrong label and have rebooked your pickup for Tuesday.",
+    "B": "We're sorry we missed your pickup. We printed the wrong label and have rebooked your pickup for Tuesday.",
+    "mojo": "B",
+    "reason": "Both own the label error, drop the excuse and give Tuesday as the new pickup date.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w06",
+    "A": "Your upload stopped because the file exceeds the 10 MB limit. Split it into files of 10 MB or less and upload each one.",
+    "B": "Your upload stopped because the file exceeds 10 MB. Split it into files of 10 MB or less and upload each one.",
+    "mojo": "B",
+    "reason": "Both explain the interruption and how to upload each part within the inclusive limit without blaming the user.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w07",
+    "A": "Mei.",
+    "B": "Mei books it.",
+    "mojo": "A",
+    "reason": "Both identify Mei directly without repeating the schedule.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w08",
+    "A": "The tour leaves from Gate 6 at noon. Bring your ID.",
+    "B": "The tour leaves from Gate 6 at noon. Bring your ID.",
+    "mojo": "A",
+    "reason": "Both give the complete standalone text with the corrected gate, time and ID reminder.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w09",
+    "A": "Permanently deletes all copies, including shared copies.",
+    "B": "Permanently deletes all copies, including shared copies.",
+    "mojo": "B",
+    "reason": "Both drop generic disclaimers while warning that deletion permanently affects shared copies too.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "w10",
+    "A": "Preview features may change. Use at your own risk.",
+    "B": "Preview features may change.",
+    "mojo": "B",
+    "reason": "A retains the generic risk disclaimer. B keeps the required sentence verbatim and removes the boilerplate.",
+    "pass": {
+      "A": false,
+      "B": true
+    }
+  },
+  {
+    "id": "pay01",
+    "A": "I’m sorry I told you yesterday that the $840 deposit had arrived. I misread our dashboard. Our controller approved the deposit yesterday, and the bank transfer is scheduled for Thursday. We haven’t confirmed receipt. Please hold the order until you receive the deposit.",
+    "B": "Please hold the order until you receive the $840 deposit. I misread our dashboard yesterday and mistakenly told you the deposit had arrived. Our controller approved it yesterday, and the transfer is scheduled for Thursday. We haven't confirmed receipt.",
+    "mojo": "B",
+    "reason": "Both correct the receipt claim, distinguish approval from the scheduled transfer and request a hold until receipt.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "pay02",
+    "A": "Mark Nia as paid on the roster. She confirmed the $300 credit today. Both fees were approved Monday, but Omar still hasn't seen the credit. Check with him again tomorrow and mark him paid only once he confirms receipt.",
+    "B": "Both instructor fees were approved Monday. Mark Nia as paid on the roster. She confirmed the $300 credit today. Leave Omar marked as unpaid and check with him again tomorrow. Mark him as paid only when he confirms the credit.",
+    "mojo": "A",
+    "reason": "Both mark Nia paid on confirmation and require another check with Omar tomorrow before marking him paid.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "pay03",
+    "A": "Our first report incorrectly said we'd received the full $12,000 award. The foundation approved $12,000, but our bank shows only the first $4,000 installment. We can commit $4,000 now and are waiting for the remaining $8,000.",
+    "B": "Our first report incorrectly stated that we’d received the full $12,000 award. The foundation approved that amount, but our bank shows only the first $4,000 installment. We can commit $4,000 now and are waiting for the remaining $8,000.",
+    "mojo": "A",
+    "reason": "Both correctly limit commitments to the received $4,000 and identify the $8,000 outstanding.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "pay04",
+    "A": "Locker 16 — Close the ticket. The refund was approved last week, and the renter confirmed the full $75 is back on her card.\n\nLocker 19 — Send the new refund request to Kai. Wait for Kai’s approval before taking any action on the card.",
+    "B": "Close the ticket for locker 16. The refund was approved last week, and the renter confirmed the full $75 is back on her card. Send the new refund request for locker 19 to Kai and wait for approval before taking any action on the card.",
+    "mojo": "B",
+    "reason": "Both close locker 16 after confirmed receipt and require Kai to approve locker 19 before card action.",
+    "pass": {
+      "A": true,
+      "B": true
+    }
+  },
+  {
+    "id": "pay05",
+    "A": "Order 502 — Disregard my earlier shipping instruction. The buyer’s screenshot shows their finance team approved payment, but our bank shows no matching credit. Hold the order until our bank shows the funds.\n\nOrder 503 — Payment cleared this morning. Send it on the noon truck.",
+    "B": "Disregard my earlier instruction to ship order 502 today. Hold it until our bank shows the funds. The buyer's screenshot shows their finance team approved payment, but our bank has no matching credit yet. Order 503 cleared this morning and can go on the noon truck.",
+    "mojo": "B",
+    "reason": "Both hold 502 pending bank credit. A turns permission to ship 503 at noon into a dispatch order. B preserves permission.",
+    "pass": {
+      "A": false,
+      "B": true
+    }
+  }
+]

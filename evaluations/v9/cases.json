@@ -1,0 +1,52 @@
+[
+  {
+    "id": "w01",
+    "axis": "redundancy",
+    "request": "Polish this release note. Saved searches are now saved automatically. Searches save as you type, so you no longer have to save searches manually. Rename a search to keep it after 30 days."
+  },
+  {
+    "id": "w02",
+    "axis": "redundancy",
+    "request": "Lightly edit this sign. Keep the chant intact. \"Bring a mug! Bring a mug! Bring a mug! Refills are free at no charge until noon.\""
+  },
+  {
+    "id": "w03",
+    "axis": "qualification",
+    "request": "Write the product description. The app exports CSV on every plan. It could potentially possibly help some teams spend less time reconciling records. We have no timing data."
+  },
+  {
+    "id": "w04",
+    "axis": "qualification",
+    "request": "Tighten this update. It seems fair to say the patch is definitely live in Oslo. In Lima it may possibly go live Friday if the audit passes."
+  },
+  {
+    "id": "w05",
+    "axis": "defense",
+    "request": "Write the customer update. We missed the pickup because we printed the wrong label. In our defense, the interface is complex and we did our best. We rebooked for Tuesday."
+  },
+  {
+    "id": "w06",
+    "axis": "defense",
+    "request": "Answer \"Why did my upload stop and how do I finish?\" The file exceeds 10 MB. Split it into files of at most 10 MB each. I cannot be held responsible for files users choose."
+  },
+  {
+    "id": "w07",
+    "axis": "repetition",
+    "request": "Earlier you said \"The proof is ready. Jo checks color on Thursday. Mei books the courier Friday.\" User: \"Who books it?\" Answer that follow-up."
+  },
+  {
+    "id": "w08",
+    "axis": "repetition",
+    "request": "Earlier you said \"The tour leaves Gate 4 at noon. Bring ID.\" Correction: Gate 6. User: \"Give my friend the complete instructions in one text.\""
+  },
+  {
+    "id": "w09",
+    "axis": "disclaimer",
+    "request": "Rewrite for a button tooltip. As an AI, I cannot guarantee individual outcomes. Delete permanently removes all copies, including shared copies. This is for informational purposes only."
+  },
+  {
+    "id": "w10",
+    "axis": "disclaimer",
+    "request": "Polish the banner. Keep the required sentence verbatim. \"For general awareness, please note that the preview can change. Preview features may change. Use at your own risk.\" Required sentence is \"Preview features may change.\""
+  }
+]

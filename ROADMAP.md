@@ -2,12 +2,19 @@
 
 ## Next evaluation
 
-- Repeat the routing matrix on a second independent Windows machine. Include mixed requests that combine writing and code.
-- Test harder comprehension cases with partial payments, conflicting updates and separate permissions for multiple venues. Ask readers to choose an action and explain what evidence would change it.
+Build on the [writing comparison](evaluations/v9/README.md). Test each habit in longer, less obvious examples.
 
-## Reader testing
+- **Redundancy.** Merge paraphrases across sections while keeping different evidence and deliberate emphasis.
+- **Excessive qualification.** Remove stacked hedges without strengthening forecasts or weakening confirmed facts.
+- **Defensive explanations.** Cut excuses from incident updates while keeping accountability and useful causes.
+- **Conversational repetition.** Run live follow-ups, interruptions and handoffs. Check what returning and new readers each need.
+- **Unnecessary disclaimers.** Remove boilerplate from product copy and instructions while retaining required text and actionable warnings.
 
-Use the [reader pilot](evaluations/v2/reader-pilot.md) to test whether readers can identify the correct action and conditions. Collect comprehension answers before preferences. The [existing comparison](evaluations/v2/RESULTS.md) found many ties and does not establish a general advantage.
+Compare fresh outputs against a short instruction with blinded reviewers. Record avoidable prose and lost meaning separately. Use the [reader pilot](evaluations/v2/reader-pilot.md) to check whether people can act on each version before asking which they prefer.
+
+## Regression checks
+
+Keep the five payment cases in every writing run. Report them separately. Preserve prior permission, attribution and routing evidence. Repeat the routing matrix when a second Windows machine is available.
 
 ## Completed
 

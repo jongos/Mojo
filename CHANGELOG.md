@@ -1,5 +1,9 @@
 # Changelog
 
+## Writing habits
+
+Refocused Mojo’s final edit and [evaluation](evaluations/v9/README.md) on redundancy, excessive qualification, defensive explanations, conversational repetition and unnecessary disclaimers. Payment accuracy now has its own regression score.
+
 ## Cross-platform loading and comprehension
 
 Added a [native CLI comparison and model-reader tests](evaluations/v8/README.md). Fixed Windows sandbox access to disposable test projects. The skill instructions are unchanged.

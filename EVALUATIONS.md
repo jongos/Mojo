@@ -1,9 +1,10 @@
 # Mojo evaluation index
 
-Start with the [cross-platform routing and comprehension results](evaluations/v8/README.md) for the current skill. Each study retains its own inputs, limitations and results.
+Start with the [five writing habits](evaluations/v9/README.md). Payment status is a separate regression check.
 
 | Question | Evidence |
 |---|---|
+| How did Windows and Linux routing and the earlier comprehension checks perform? | [Routing and comprehension](evaluations/v8/README.md) |
 | How did longer handoffs and approval limits perform? | [Windows and longer conversations](evaluations/v7/README.md) |
 | How did consolidation affect editing? | [Simplification comparison](evaluations/v6/README.md) |
 | Does a short answer stay on topic? | [Interrupted conversations and discovery](evaluations/v5/README.md) |
