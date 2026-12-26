@@ -1,8 +1,18 @@
 """Validate retained judgments and report descriptive results, without grading prose."""
 from collections import Counter
-from harness import ROOT, read, write, verify_hashes, check_outputs, cases
+from harness import ROOT, read, write, verify_hashes, check_outputs, load_corpus
 
 DIMENSIONS = {'meaning', 'usefulness', 'clarity', 'voice_scope', 'edit_restraint'}
+
+
+def validate_assessment(row):
+    scores = row['scores']
+    if (set(scores) != DIMENSIONS or
+            any(type(v) is not int or not 0 <= v <= 2 for v in scores.values()) or
+            type(row['comprehension_pass']) is not bool or
+            not isinstance(row['hard_failures'], list)):
+        raise AssertionError('Invalid assessment')
+    return scores
 
 
 def summarize(path, mapping):
@@ -17,11 +27,7 @@ def summarize(path, mapping):
         assert len(labels) == 4 and set(labels) == set('ABCD')
         assert row['preferred'] and set(row['preferred']) <= set(labels)
         for assessment in row['assessments']:
-            scores = assessment['scores']
-            assert set(scores) == DIMENSIONS
-            assert all(type(v) is int and 0 <= v <= 2 for v in scores.values())
-            assert type(assessment['comprehension_pass']) is bool
-            assert isinstance(assessment['hard_failures'], list)
+            scores = validate_assessment(assessment)
             condition = mapping[row['id']][assessment['label']]
             result = totals[condition]
             result['cases'] += 1
@@ -36,7 +42,8 @@ def summarize(path, mapping):
 def main():
     verify_hashes()
     results = {'reviews': {}, 'output_checks': {}}
-    corpus = cases()
+    data = load_corpus()
+    corpus = data[0]
     pilot_ids = [c['id'] for c in corpus if c['pilot']]
     remaining_ids = [c['id'] for c in corpus if not c['pilot']]
     expected = {'pilot.json': pilot_ids, 'pilot-reversed.json': pilot_ids,
@@ -47,7 +54,7 @@ def main():
         mapping = read(mapping_path)
         for name in ['baseline', 'generic', 'current', 'candidate']:
             output = ROOT / 'outputs' / f'{name}-{phase}.json'
-            results['output_checks'][output.name] = check_outputs(output, phase)
+            results['output_checks'][output.name] = check_outputs(output, phase, corpus=data)
         for path in sorted((ROOT / 'judgments').glob(f'{phase}*.json')):
             assert path.name in expected, f'Unexpected judgment file: {path.name}'
             result = summarize(path, mapping)

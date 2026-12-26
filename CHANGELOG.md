@@ -1,5 +1,9 @@
 # Changelog
 
+## Simpler guidance and evaluation workflow
+
+One guide now covers progress, handoffs, failures and permissions. The previous URL still works. The README offers three starter prompts and a [study index](EVALUATIONS.md). The v2 tools share assessment validation and reuse parsed inputs. See the [fresh comparison](evaluations/v6/README.md).
+
 ## Brief follow-ups
 
 Keep unrelated approvals out of narrow answers while retaining pending decisions in handoffs. See [live conversation and discovery checks](evaluations/v5/README.md).

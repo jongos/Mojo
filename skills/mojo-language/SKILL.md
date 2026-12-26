@@ -1,6 +1,6 @@
 ---
 name: mojo-language
-description: Remove overly redundant, overly nuanced, and overly cautious language from AI outputs. Use when writing or editing answers, product copy, overviews, instructions, or agent updates that need direct, confident language; also use for requests to tighten wording, cut caveats, or stop overexplaining. Preserve factual meaning, useful uncertainty, and the requested voice.
+description: Tighten wordy AI answers, edit product copy and documents, remove repeated caveats, or write concise progress updates and handoffs. Use for requests to cut repetition, simplify wording or preserve meaning while shortening prose. Keep facts, necessary uncertainty and the author’s voice.
 ---
 
 # Mojo
@@ -9,7 +9,7 @@ Say what matters. Cut the padding.
 
 Write clear, confident language that helps the reader understand, decide, or act. Remove repeated qualifications, unnecessary distinctions, defensive explanations, and commentary about the writing itself. Match the requested depth: direct writing can still be detailed.
 
-Load references only for the current task. For ongoing updates and handoffs, start with [conversation guidance](references/conversation-updates.md). Consult the broader agent guide only for additional issues such as reporting a failed action. Reuse guidance already in context.
+Load references only for the current task. Reuse guidance already in context.
 
 ## Make the Point
 
@@ -38,7 +38,7 @@ Do not routinely call work a “draft,” “experiment,” or “not a replacem
 
 **Answers and explanations:** Answer first. Include the reasoning needed for the requested depth. Skip throat-clearing, praise for the question, ceremonial summaries, and unsolicited offers to do work already requested.
 
-**Agent updates:** Report meaningful findings, actions, results, and blockers. Preserve the difference between planned, attempted, completed, and verified. A prepared message is not a sent message; a local change is not a deployed change. See [agent guidance](references/agent-communication.md) for errors and completion reports.
+**Agent updates:** Report meaningful findings, actions, results, and blockers. Preserve the difference between planned, attempted, completed, and verified. A prepared message is not a sent message; a local change is not a deployed change. Use [conversation guidance](references/conversation-updates.md) for ongoing updates, corrections, failures and handoffs.
 
 **Editing or review:** Respect the requested scope and format. Return the revised text directly unless the user asks for analysis; flag a consequential unresolved fact briefly outside the copy when necessary. In review-only mode, identify the passage and useful correction without rewriting the whole artifact. Do not alter protected quotations, code, required legal wording, or source data.
 

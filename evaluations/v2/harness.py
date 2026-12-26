@@ -30,7 +30,7 @@ def text_hash(path):
     return hashlib.sha256(path.read_text(encoding='utf-8').encode('utf-8')).hexdigest()
 
 
-def cases():
+def cases(rubric=None):
     data = read(ROOT / 'cases.json')
     ids = [c['id'] for c in data]
     assert len(data) == 60 and len(set(ids)) == 60, 'Expected 60 unique cases'
@@ -43,7 +43,8 @@ def cases():
         assert sum(c['split'] == 'heldout' for c in group) == 5
         assert sum(c['pilot'] is True for c in group) == 2
     assert all(c['split'] == 'development' for c in data if c['pilot'])
-    rubric = read(ROOT / 'rubric.json')
+    if rubric is None:
+        rubric = read(ROOT / 'rubric.json')
     assert set(rubric) == set(ids)
     for row in rubric.values():
         assert row['invariants'] and row['questions'] and row['hard_failures']
@@ -79,14 +80,18 @@ def prepare():
     })
 
 
-def check_outputs(path, phase):
-    data = cases()
+def load_corpus():
+    rubric = read(ROOT / 'rubric.json')
+    return cases(rubric), rubric
+
+
+def check_outputs(path, phase, *, corpus=None, rows=None):
+    data, rubric = load_corpus() if corpus is None else corpus
     expected = {c['id'] for c in data if phase == 'all' or c['pilot'] == (phase == 'pilot')}
-    outputs = read(path)
+    outputs = read(path) if rows is None else rows
     ids = [o['id'] for o in outputs]
     assert len(ids) == len(set(ids)) and set(ids) == expected, 'Missing, extra or duplicate outputs'
     assert all(isinstance(o['output'], str) and o['output'].strip() for o in outputs)
-    rubric = read(ROOT / 'rubric.json')
     flags = []
     for row in outputs:
         missing = [s for s in rubric[row['id']]['protected'] if s not in row['output']]

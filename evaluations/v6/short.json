@@ -1,0 +1,14 @@
+[
+  {"id":"station","output":"The east stairs at West Street are closed, but the lift is open. Dispatch heard a bang, and a rider suspects a transformer, but the cause is unconfirmed and the utility has received no outage reports."},
+  {"id":"crate","output":"Lin saw two cracked bowls at intake. The driver says the crate tipped at the dock. The packers photographed all six bowls before pickup, but only four are clearly visible. Keep the original photos and send copies to the insurer as requested. The cause of the cracks and who will pay remain unresolved."},
+  {"id":"survey","output":"31 of 45 respondents supported later hours\n- Only 45 of 900 members replied (5%), so overall support is unclear.\n- The supervisor says two staff would volunteer. Payroll confirmed one person is eligible for overtime. We don’t know if that person is one of the volunteers."},
+  {"id":"keys","output":"Hey Bo, I had it backwards. You’re picking up the keys tonight and I’ll open at 8 tomorrow morning. — Ari"},
+  {"id":"labels","output":"- Vera — Manage the mailing list.\n- Jae — Check the addresses this time.\n- Max — Print the labels by Thursday if you get the file Wednesday."},
+  {"id":"soundcheck","output":"Soundcheck is still at 4.\n- Nell’s booking the van.\n- Theo and I are moving the amps.\n- The venue’s handling parking passes as usual."},
+  {"id":"payment","output":"Payment status unknown\nWe lost contact after you selected Pay, but your bank may still process the payment, so check your order status before paying again.\nView order history"},
+  {"id":"restore","output":"We restored only the 14:20 snapshot. Later edits may be missing. Compare it with your read-only local copy before you resume editing.\nOpen local copy in a new tab"},
+  {"id":"permit","output":"Your application is safe in drafts. We haven’t received a submission receipt. Reopen the draft and check for a receipt. Submit only if none appears. The market office reviews submitted applications."},
+  {"id":"reply","output":"I can bring four folding chairs."},
+  {"id":"intact","output":"The library closes at noon on Friday. Please return books through the slot beside the main entrance."},
+  {"id":"typo","output":"North Pier / Cobalt Blue / waterproof pouch / NP-07b"}
+]

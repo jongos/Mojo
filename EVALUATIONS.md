@@ -1,0 +1,13 @@
+# Mojo evaluation index
+
+Start with the [simplification comparison](evaluations/v6/README.md) for the current skill. Each study retains its own inputs, limitations and results.
+
+| Question | Evidence |
+|---|---|
+| Does a short answer stay on topic? | [Interrupted conversations and discovery](evaluations/v5/README.md) |
+| Which references did agents open? | [Selective loading and installation](evaluations/v4/README.md) |
+| Who proposed, approved or verified each action? | [Attribution and follow-up](evaluations/v3/RESULTS.md) |
+| Does a longer rewrite preserve meaning? | [Document benchmark and corrections](evaluations/v2/RESULTS.md) |
+| How did the first version perform? | [Original archive](evaluations/README.md) and [results](evaluations/RESULTS.md) |
+
+Run `python evaluations/verify.py` for the original archive and `python evaluations/v2/harness.py verify` for the frozen document benchmark inputs. Follow each study’s instructions for its own scoring. The [reader pilot](evaluations/v2/reader-pilot.md) is a proposed human study.

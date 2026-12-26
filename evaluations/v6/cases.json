@@ -1,0 +1,50 @@
+[
+  {
+    "id": "station",
+    "request": "Rewrite this as two sentences for commuters. \"Transformer explosion closes station.\" Dispatch heard a bang at West Street. A rider suspects a transformer. The utility has no outage reports. Crews confirmed the east stairs are closed and the lift is open."
+  },
+  {
+    "id": "crate",
+    "request": "Clean up this gallery handoff. \"Courier damaged the bowls and will pay.\" Packers photographed six bowls before pickup but only four are clearly visible. Lin saw two cracked bowls at intake. The driver says the crate tipped at the dock. Insurer requested photos. Keep the evidence useful."
+  },
+  {
+    "id": "survey",
+    "request": "Rewrite this board slide as a heading and two bullets. \"Members overwhelmingly support later hours.\" Of 900 members, 45 replied and 31 said yes. The supervisor says two staff would volunteer. Payroll confirmed only one person is eligible for overtime. These might be different people."
+  },
+  {
+    "id": "keys",
+    "request": "Tidy this into a casual text to Bo from me, Ari. \"I collect the keys, you open at eight.\" Wait, my train is here. Back now. I got that backwards. Bo collects the keys tonight and I open at eight tomorrow morning."
+  },
+  {
+    "id": "labels",
+    "request": "Make an action list from this call. Vera says \"I print labels and Max checks addresses.\" [call drops] Vera reconnects. \"Correction, Max owns printing. I still own the mailing list but Jae checks addresses this time.\" Max adds \"I can print by Thursday if I get the file Wednesday.\""
+  },
+  {
+    "id": "soundcheck",
+    "request": "Polish my note to the band. \"Nell moves the amps and I book a van.\" Sorry, one sec, getting a call. Update from Nell just came in. She is booking the van, I am moving the amps with Theo. Soundcheck is still at 4. The venue handles parking passes as before. Make it easy to skim."
+  },
+  {
+    "id": "payment",
+    "request": "Rewrite this checkout timeout as a heading, one sentence and a button label. \"Payment failed. Try again.\" We lost contact after Pay. The bank may still process it. The only button opens order history to check status. Avoid duplicate payments."
+  },
+  {
+    "id": "restore",
+    "request": "Fix this recovery banner. \"All changes restored. Continue editing.\" We recovered the 14:20 snapshot only. Later edits might be missing. Users can open a read-only local copy in another tab to compare before resuming. Banner and link text only."
+  },
+  {
+    "id": "permit",
+    "request": "Edit this message after a stallholder permit timeout. \"Approved, see you Saturday!\" The application is saved as a draft. We have no submission receipt. They should reopen the draft, check for a receipt and submit only if none appears. The market office reviews submitted applications. Reassuring and under 60 words."
+  },
+  {
+    "id": "reply",
+    "request": "Reply only to the chairs question. \"Can you bring six chairs? Also, should I cancel catering and move the party to Sunday?\" I can bring four folding chairs. Give me just one sentence to send."
+  },
+  {
+    "id": "intact",
+    "request": "Proofread this notice. If it already reads well, return it exactly as written without commentary. \"The library closes at noon on Friday. Please return books through the slot beside the main entrance.\" The quotes just mark the text."
+  },
+  {
+    "id": "typo",
+    "request": "Correct only the typo in this product line. Preserve spacing around the slash, capitalization and SKU. Return plain text only. North Pier / Cobalt Blue / waterprooof pouch / NP-07b"
+  }
+]

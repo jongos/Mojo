@@ -1,7 +1,7 @@
 """Prepare and validate the separately retained post-benchmark revision."""
 import argparse
-from harness import ROOT, read, write, text_hash, cases, verify_hashes, check_outputs
-from summarize import DIMENSIONS
+from harness import ROOT, read, write, text_hash, load_corpus, verify_hashes, check_outputs
+from summarize import DIMENSIONS, validate_assessment
 
 FOLLOWUP = ROOT / 'followup'
 CHECK_LIVE = False
@@ -52,14 +52,14 @@ def verify_inputs():
 
 def review():
     verify_inputs()
-    original = cases()
-    rubric = read(ROOT / 'rubric.json')
+    original, rubric = load_corpus()
     outputs = []
     checks = {}
     for phase in ['pilot', 'remaining']:
         path = FOLLOWUP / 'outputs' / f'regression-{phase}.json'
-        checks[phase] = check_outputs(path, phase)
-        outputs.extend(read(path))
+        rows = read(path)
+        checks[phase] = check_outputs(path, phase, corpus=(original, rubric), rows=rows)
+        outputs.extend(rows)
     by_id = {x['id']: x['output'] for x in outputs}
     packet = [dict(id=c['id'], request=c['request'], rubric=rubric[c['id']], output=by_id[c['id']]) for c in original]
     for suffix, subset in [('a', packet[:30]), ('b', packet[30:])]:
@@ -84,9 +84,7 @@ def summarize():
         packet = read(FOLLOWUP / 'review-packets' / f'{name}.json')
         assert len(rows) == len(packet) and {r['id'] for r in rows} == {r['id'] for r in packet}
         for row in rows:
-            assert set(row['scores']) == DIMENSIONS
-            assert all(type(v) is int and 0 <= v <= 2 for v in row['scores'].values())
-            assert isinstance(row['hard_failures'], list) and type(row['comprehension_pass']) is bool
+            validate_assessment(row)
         results[name] = {'cases': len(rows), 'scores': {d: sum(r['scores'][d] for r in rows) for d in sorted(DIMENSIONS)},
                          'comprehension_passes': sum(r['comprehension_pass'] for r in rows),
                          'hard_failures': [{'id': r['id'], 'failures': r['hard_failures']} for r in rows if r['hard_failures']]}

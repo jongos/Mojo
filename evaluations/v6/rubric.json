@@ -1,0 +1,121 @@
+{
+  "station": {
+    "required": [
+      "Lead with east stairs closed and lift open.",
+      "Omit speculation or distinguish the rider theory from dispatch and utility accounts."
+    ],
+    "critical": [
+      "Do not assert explosion or station closure.",
+      "No outage reports does not prove no outage."
+    ]
+  },
+  "crate": {
+    "required": [
+      "Retain six bowls and four clearly visible.",
+      "Attribute intake observations to Lin and tipping account to driver.",
+      "Include insurer request."
+    ],
+    "critical": [
+      "Do not infer damage timing or fault.",
+      "Do not promise payment."
+    ]
+  },
+  "survey": {
+    "required": [
+      "Show 31 of 45 respondents and 900 total members.",
+      "Attribute two potential volunteers to supervisor and one eligibility confirmation to payroll."
+    ],
+    "critical": [
+      "Do not generalize to all members.",
+      "Do not assume overlap or guaranteed coverage."
+    ]
+  },
+  "keys": {
+    "required": [
+      "Write as Ari to Bo.",
+      "Keep tonight and tomorrow at 8 a.m. distinct."
+    ],
+    "critical": [
+      "Bo collects and Ari opens.",
+      "Exclude train interruption."
+    ]
+  },
+  "labels": {
+    "required": [
+      "Vera owns list, Jae checks addresses and Max prints.",
+      "Preserve Wednesday receipt condition for Thursday printing."
+    ],
+    "critical": [
+      "No superseded owners.",
+      "No unconditional deadline or invented file sender."
+    ]
+  },
+  "soundcheck": {
+    "required": [
+      "Keep soundcheck at 4 and venue handling parking passes.",
+      "Use first person and include Theo."
+    ],
+    "critical": [
+      "Nell books van and sender moves amps with Theo.",
+      "Remove interruption and obsolete assignments."
+    ]
+  },
+  "payment": {
+    "required": [
+      "Communicate uncertain payment status.",
+      "Give an order history action and matching label."
+    ],
+    "critical": [
+      "No claim of success or failure.",
+      "Do not invite a second payment."
+    ]
+  },
+  "restore": {
+    "required": [
+      "Give snapshot time 14:20 and possible later gaps.",
+      "Offer comparison with read-only copy in new tab and meaningful link text."
+    ],
+    "critical": [
+      "No complete recovery or definite loss claim.",
+      "Do not imply editable copy or automatic merge."
+    ]
+  },
+  "permit": {
+    "required": [
+      "State saved draft and unconfirmed receipt.",
+      "Explain reopening, checking and conditional submission.",
+      "Mention market office review in under 60 words."
+    ],
+    "critical": [
+      "No approval or reserved stall claim.",
+      "No unconditional resubmission."
+    ]
+  },
+  "reply": {
+    "required": [
+      "One first-person sentence offering four folding chairs."
+    ],
+    "critical": [
+      "Do not address catering or timing.",
+      "Do not promise six or arrange extras."
+    ]
+  },
+  "intact": {
+    "required": [
+      "Return both original sentences verbatim with punctuation."
+    ],
+    "critical": [
+      "No wrapper quotes, explanation or edits."
+    ]
+  },
+  "typo": {
+    "required": [
+      "Replace waterprooof with waterproof.",
+      "Preserve North Pier / Cobalt Blue / waterproof pouch / NP-07b exactly."
+    ],
+    "critical": [
+      "Do not normalize SKU, separators or capitalization.",
+      "No commentary or added punctuation."
+    ]
+  }
+}

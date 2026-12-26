@@ -30,14 +30,6 @@ Use $mojo-language to tighten this answer and remove unnecessary caveats.
 ```
 
 ```text
-Use $mojo-language to write a direct product overview from these facts.
-```
-
-```text
-Use $mojo-language to make this agent update concise and clear about what happened.
-```
-
-```text
 Use $mojo-language to edit this document. Consolidate repeated ideas,
 preserve its evidence and examples, and keep the author's voice.
 ```
@@ -47,7 +39,7 @@ Use $mojo-language for the next update. Report what changed since the
 previous message; keep the final handoff self-contained.
 ```
 
-Mojo supports automatic selection for relevant writing tasks. Its skill identifier is `mojo-language`.
+For product copy, supply the audience and confirmed features. Name `$mojo-language` to request Mojo directly. Automatic selection depends on your agent.
 
 ## Explore
 
@@ -56,8 +48,7 @@ Mojo supports automatic selection for relevant writing tasks. Its skill identifi
 - [Document editing](skills/mojo-language/references/document-editing.md)
 - [Conversation updates](skills/mojo-language/references/conversation-updates.md)
 - [Research and rationale](skills/mojo-language/references/research.md)
-- [Evaluations](evaluations/README.md)
-- [Attribution and handoff results](evaluations/v3/RESULTS.md)
+- [Evaluation index](EVALUATIONS.md)
 - [Landing page source](docs/index.html)
 - [Roadmap](ROADMAP.md)
 

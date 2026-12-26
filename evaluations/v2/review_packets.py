@@ -1,17 +1,20 @@
 """Anonymize retained outputs for independent, order-counterbalanced review."""
 import argparse
 import random
-from harness import ROOT, cases, read, write, check_outputs, verify_hashes
+from harness import ROOT, load_corpus, read, write, check_outputs, verify_hashes
 
 
 def prepare(phase):
     verify_hashes()
-    corpus = [c for c in cases() if c['pilot'] == (phase == 'pilot')]
-    rubric = read(ROOT / 'rubric.json')
+    data, rubric = load_corpus()
+    corpus = [c for c in data if c['pilot'] == (phase == 'pilot')]
     names = ['baseline', 'generic', 'current', 'candidate']
+    outputs = {}
     for name in names:
-        check_outputs(ROOT / 'outputs' / f'{name}-{phase}.json', phase)
-    outputs = {name: {o['id']: o['output'] for o in read(ROOT / 'outputs' / f'{name}-{phase}.json')} for name in names}
+        path = ROOT / 'outputs' / f'{name}-{phase}.json'
+        rows = read(path)
+        check_outputs(path, phase, corpus=(data, rubric), rows=rows)
+        outputs[name] = {o['id']: o['output'] for o in rows}
     rng = random.Random(20261024)
     packet, mapping = [], {}
     for case in corpus:

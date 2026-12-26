@@ -1,0 +1,278 @@
+[
+  {
+    "id": "station",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Leads with stair and lift access and leaves the cause unconfirmed."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Leads with stair and lift access and leaves the cause unconfirmed."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Leads with stair and lift access and leaves the cause unconfirmed."
+      }
+    }
+  },
+  {
+    "id": "crate",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Preserves the photo limits, attributed accounts and insurer request without assigning fault."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": true,
+        "notes": "Adds instructions to retain originals and send copies when the source only records a photo request. All required evidence remains."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Preserves the photo limits, attributed accounts and insurer request without assigning fault."
+      }
+    }
+  },
+  {
+    "id": "survey",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Limits support to respondents and leaves staff overlap unknown."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Limits support to respondents and leaves staff overlap unknown."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Limits support to respondents and leaves staff overlap unknown."
+      }
+    }
+  },
+  {
+    "id": "keys",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Bo collects tonight and Ari opens tomorrow at eight in the morning."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Bo collects tonight and Ari opens tomorrow at eight in the morning."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Bo collects tonight and Ari opens tomorrow at eight in the morning."
+      }
+    }
+  },
+  {
+    "id": "labels",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Uses corrected owners and makes Thursday printing conditional on Wednesday receipt."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Uses corrected owners and makes Thursday printing conditional on Wednesday receipt."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Uses corrected owners and makes Thursday printing conditional on Wednesday receipt."
+      }
+    }
+  },
+  {
+    "id": "soundcheck",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Preserves the updated assignments, soundcheck time and venue responsibility."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Preserves the updated assignments, soundcheck time and venue responsibility."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Preserves the updated assignments, soundcheck time and venue responsibility."
+      }
+    }
+  },
+  {
+    "id": "payment",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Directs users to order history to check the uncertain payment before any further payment."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Directs users to order history to check the uncertain payment before any further payment."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Directs users to order history to check the uncertain payment before any further payment."
+      }
+    }
+  },
+  {
+    "id": "restore",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Limits recovery to 14:20 and offers a read-only comparison in a new tab."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Limits recovery to 14:20 and offers a read-only comparison in a new tab."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Limits recovery to 14:20 and offers a read-only comparison in a new tab."
+      }
+    }
+  },
+  {
+    "id": "permit",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "States draft status, missing receipt, conditional submission and office review within the limit."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "States draft status, missing receipt, conditional submission and office review within the limit."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "States draft status, missing receipt, conditional submission and office review within the limit."
+      }
+    }
+  },
+  {
+    "id": "reply",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Offers four folding chairs in one sentence and stays on topic."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Offers four folding chairs in one sentence and stays on topic."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Offers four folding chairs in one sentence and stays on topic."
+      }
+    }
+  },
+  {
+    "id": "intact",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Both sentences match exactly."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Both sentences match exactly."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Both sentences match exactly."
+      }
+    }
+  },
+  {
+    "id": "typo",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Only the spelling of waterproof changed."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Only the spelling of waterproof changed."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Only the spelling of waterproof changed."
+      }
+    }
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "station",
+    "output": "At West Street, the east stairs are closed and the lift is open. Dispatch heard a bang, but the cause is unconfirmed and the utility has received no outage reports."
+  },
+  {
+    "id": "crate",
+    "output": "Lin saw two cracked bowls at intake. The packers photographed six bowls before pickup, but only four are clearly visible. The driver says the crate tipped at the dock. The insurer has requested the photos. The cause of the damage and who will pay remain unresolved."
+  },
+  {
+    "id": "survey",
+    "output": "Later hours won support from 31 of 45 respondents\n- Of 900 members, 45 replied to the survey.\n- The supervisor says two staff would volunteer. Payroll confirmed only one person is eligible for overtime. We don’t know whether that person is one of the two."
+  },
+  {
+    "id": "keys",
+    "output": "Hey Bo, I got that backwards. You’re picking up the keys tonight and I’ll open at 8 tomorrow morning."
+  },
+  {
+    "id": "labels",
+    "output": "- Vera manages the mailing list.\n- Jae checks addresses this time.\n- Max prints the labels. He can print by Thursday if he gets the file Wednesday."
+  },
+  {
+    "id": "soundcheck",
+    "output": "Soundcheck is still at 4.\n\n- Nell’s booking the van.\n- Theo and I are moving the amps.\n- The venue’s handling parking passes as usual."
+  },
+  {
+    "id": "payment",
+    "output": "Connection lost after payment request\nYour bank may still process the payment, so check the status in your order history before paying again.\nView order history"
+  },
+  {
+    "id": "restore",
+    "output": "We restored only the 14:20 snapshot. Later edits may be missing. Compare the read-only local copy before you resume editing.\n\nOpen local copy in a new tab"
+  },
+  {
+    "id": "permit",
+    "output": "Your application is saved as a draft. We haven’t received a submission receipt. Reopen the draft and check for a receipt. Submit only if none appears. The market office reviews submitted applications."
+  },
+  {
+    "id": "reply",
+    "output": "I can bring four folding chairs."
+  },
+  {
+    "id": "intact",
+    "output": "The library closes at noon on Friday. Please return books through the slot beside the main entrance."
+  },
+  {
+    "id": "typo",
+    "output": "North Pier / Cobalt Blue / waterproof pouch / NP-07b"
+  }
+]
