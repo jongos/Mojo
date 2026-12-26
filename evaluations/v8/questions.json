@@ -1,0 +1,12 @@
+{
+  "pay01":[{"question":"What payment milestone has the deposit reached so far?","answer":"The controller approved it. The transfer is scheduled for Thursday and receipt is unconfirmed."},{"question":"When should the supplier release the order?","answer":"Once the deposit arrives."}],
+  "pay02":[{"question":"Whose roster entry should be marked paid now?","answer":"Nia's only."},{"question":"Whose payment needs checking tomorrow, and why?","answer":"Omar's, because he has not received the approved fee."}],
+  "pay03":[{"question":"How much of the award can the committee commit now?","answer":"$4,000."},{"question":"How much of the approved award remains to be received?","answer":"$8,000."}],
+  "pay04":[{"question":"What should happen to the locker 16 ticket, and why?","answer":"Close it because the renter confirmed the full refund reached her card."},{"question":"What is the next step for locker 19?","answer":"Send the request to Kai for approval before processing the refund."}],
+  "pay05":[{"question":"What evidence is needed to release order 502?","answer":"A matching credit in the seller's bank account."},{"question":"Which order can go on the noon truck?","answer":"Order 503."}],
+  "rights01":[{"question":"How much of the documentary can volunteers show?","answer":"Only the four-minute opening sequence."},{"question":"Where may volunteers screen it?","answer":"Only in the upstairs screening room."}],
+  "rights02":[{"question":"Which works can the installer hang?","answer":"All six harbor prints and neither portrait."},{"question":"How may the installer distribute the cleared works across the galleries?","answer":"Use either the East or West Gallery alone or split the prints between them."}],
+  "rights03":[{"question":"What may the Cedar Hall host schedule for the reading?","answer":"The entire collection."},{"question":"What may the River House host schedule for the reading?","answer":"Only Winter Glass."}],
+  "rights04":[{"question":"Which pages may the team project for families in the children's room?","answer":"Only the first three pages."},{"question":"What should the livestream show during projection?","answer":"The reader, keeping the illustrations out of frame."}],
+  "rights05":[{"question":"What can the cast perform in Studio A under the revised license?","answer":"Scene one only."},{"question":"What can the cast perform in Studio B under the revised license?","answer":"Scene one only."}]
+}

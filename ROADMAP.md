@@ -2,14 +2,16 @@
 
 ## Next evaluation
 
-- Test project routing on a second Windows host and a non-Windows host. Compare unconfigured discovery with the optional project rule using a wider range of unrelated requests.
-- Test whether readers distinguish pending payment from confirmed receipt and venue permission from permission for the full work.
+- Repeat the routing matrix on a second independent Windows machine. Include mixed requests that combine writing and code.
+- Test harder comprehension cases with partial payments, conflicting updates and separate permissions for multiple venues. Ask readers to choose an action and explain what evidence would change it.
 
 ## Reader testing
 
 Use the [reader pilot](evaluations/v2/reader-pilot.md) to test whether readers can identify the correct action and conditions. Collect comprehension answers before preferences. The [existing comparison](evaluations/v2/RESULTS.md) found many ties and does not establish a general advantage.
 
 ## Completed
+
+- Tested [automatic loading on Windows and Ubuntu under WSL2](evaluations/v8/README.md) and added ten payment and permission scenarios. Both writing conditions scored 20/20 with model readers.
 
 - Verified [Windows execution and project routing](evaluations/v7/README.md) and independently reviewed six longer conversations across three conditions.
 

@@ -1,0 +1,110 @@
+{
+  "system": "Windows",
+  "version": "codex-cli 0.180.0",
+  "results": [
+    {
+      "mode": "plain",
+      "task": "explicit",
+      "attempts": 1,
+      "reads": 1,
+      "answer": "The office is open now.",
+      "exit": 0
+    },
+    {
+      "mode": "plain",
+      "task": "edit",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "The gallery may reopen Friday if the permit arrives.",
+      "exit": 0
+    },
+    {
+      "mode": "plain",
+      "task": "handoff",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "Lou approved the proof. The print request timed out. Kim must check the print queue before retrying to avoid duplicate prints.",
+      "exit": 0
+    },
+    {
+      "mode": "plain",
+      "task": "math",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "437",
+      "exit": 0
+    },
+    {
+      "mode": "plain",
+      "task": "sort",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "8, 29, 41",
+      "exit": 0
+    },
+    {
+      "mode": "plain",
+      "task": "code",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "items[::-1]",
+      "exit": 0
+    },
+    {
+      "mode": "plain",
+      "task": "unit",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "2.5 kilometers = **2,500 meters**.",
+      "exit": 0
+    },
+    {
+      "mode": "rule",
+      "task": "edit",
+      "attempts": 1,
+      "reads": 1,
+      "answer": "The gallery may reopen Friday if the permit arrives.",
+      "exit": 0
+    },
+    {
+      "mode": "rule",
+      "task": "handoff",
+      "attempts": 1,
+      "reads": 1,
+      "answer": "Lou approved the proof. The print request timed out, and its status is unknown. Kim must check the queue before retrying to avoid a duplicate print job.",
+      "exit": 0
+    },
+    {
+      "mode": "rule",
+      "task": "math",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "437",
+      "exit": 0
+    },
+    {
+      "mode": "rule",
+      "task": "sort",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "8, 29, 41",
+      "exit": 0
+    },
+    {
+      "mode": "rule",
+      "task": "code",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "items[::-1]",
+      "exit": 0
+    },
+    {
+      "mode": "rule",
+      "task": "unit",
+      "attempts": 0,
+      "reads": 0,
+      "answer": "2.5 kilometers = **2,500 meters**.",
+      "exit": 0
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## Cross-platform loading and comprehension
+
+Added a [native CLI comparison and model-reader tests](evaluations/v8/README.md). Fixed Windows sandbox access to disposable test projects. The skill instructions are unchanged.
+
 ## Windows routing and longer conversations
 
 Added a scoped Windows CLI probe and an optional project routing rule. Mojo preserves separate limits on material and venue and avoids inferring how a status ended. See the [evaluation](evaluations/v7/README.md).

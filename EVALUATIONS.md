@@ -1,9 +1,10 @@
 # Mojo evaluation index
 
-Start with the [Windows and longer conversation checks](evaluations/v7/README.md) for the current skill. Each study retains its own inputs, limitations and results.
+Start with the [cross-platform routing and comprehension results](evaluations/v8/README.md) for the current skill. Each study retains its own inputs, limitations and results.
 
 | Question | Evidence |
 |---|---|
+| How did longer handoffs and approval limits perform? | [Windows and longer conversations](evaluations/v7/README.md) |
 | How did consolidation affect editing? | [Simplification comparison](evaluations/v6/README.md) |
 | Does a short answer stay on topic? | [Interrupted conversations and discovery](evaluations/v5/README.md) |
 | Which references did agents open? | [Selective loading and installation](evaluations/v4/README.md) |

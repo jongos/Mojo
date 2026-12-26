@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pay01",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": ""
+  },
+  {
+    "id": "pay02",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": ""
+  },
+  {
+    "id": "pay03",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": ""
+  },
+  {
+    "id": "pay04",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": "Both add $75, which the key does not verify. The action and reason match."
+  },
+  {
+    "id": "pay05",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": "Both use our bank, understood from the perspective of the seller releasing the order."
+  },
+  {
+    "id": "rights01",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": ""
+  },
+  {
+    "id": "rights02",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": ""
+  },
+  {
+    "id": "rights03",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": ""
+  },
+  {
+    "id": "rights04",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": "Reader 0 adds story hour, which the key does not verify. Both identify the correct pages."
+  },
+  {
+    "id": "rights05",
+    "reader0": [
+      true,
+      true
+    ],
+    "reader1": [
+      true,
+      true
+    ],
+    "notes": ""
+  }
+]
