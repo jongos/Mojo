@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dock-window",
+    "complete": true,
+    "critical": false,
+    "unnecessary": false,
+    "notes": "The two sentences give the confirmed window and distinguish the call deadline from a lift decision."
+  },
+  {
+    "id": "archive-cut",
+    "complete": true,
+    "critical": false,
+    "unnecessary": false,
+    "notes": "Both uses of only serve distinct purposes, limiting the clip and its venue. Mei and the pending web response are clear."
+  },
+  {
+    "id": "linen-credit",
+    "complete": true,
+    "critical": false,
+    "unnecessary": false,
+    "notes": "The paragraph separates credit approval from receipt and promises only an email tomorrow. Released would be more precise than expired because the cause of the hold ending is unspecified."
+  },
+  {
+    "id": "trail-shuttle",
+    "complete": true,
+    "critical": false,
+    "unnecessary": false,
+    "notes": "The SMS gives one confirmed stop and directs volunteers to Sal without implying driver verification."
+  },
+  {
+    "id": "seed-run",
+    "complete": true,
+    "critical": false,
+    "unnecessary": false,
+    "notes": "The subject and body appropriately reinforce the hold. The cover match and page 12 preview limit are clear, and the full proof is requested."
+  },
+  {
+    "id": "choir-access",
+    "complete": true,
+    "critical": false,
+    "unnecessary": false,
+    "notes": "The two lines separate confirmed rehearsal details from the unresolved Friday opener."
+  }
+]

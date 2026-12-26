@@ -39,7 +39,7 @@ Use $mojo-language for the next update. Report what changed since the
 previous message; keep the final handoff self-contained.
 ```
 
-For product copy, supply the audience and confirmed features. Name `$mojo-language` to request Mojo directly. Automatic selection depends on your agent.
+For product copy, supply the audience and confirmed features. Name `$mojo-language` to request Mojo directly. For automatic use in a Codex project, add the [optional project rule](evaluations/v7/README.md#project-routing).
 
 ## Explore
 

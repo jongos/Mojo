@@ -2,9 +2,13 @@
 
 Use when editing conditions, exclusions, quantities, comparisons or multilingual copy. Ordinary prose does not need a formal checklist.
 
+When the source gives only an outcome, preserve that level of detail. For example, a removed hold may have ended for several reasons. Do not claim it expired without evidence.
+
 Preserve who acts, what happens, when it applies and the strength of the claim. Check the smallest words closely: only, unless, except, before, after, at least, fewer than, may and must can carry the rule. Preserve AND versus OR, inclusive bounds, negation scope and the population behind a statistic. Do not turn a necessary condition into a sufficient one.
 
 “To qualify, A and B are required” can become “You need A and B to qualify.” “You qualify when A and B” adds a sufficiency claim. For access rules, keep an explicit “or” when either role independently qualifies rather than introducing an ambiguous combined-role reading.
+
+When permission limits both the material and where it can be used, preserve both limits independently. Approval for an excerpt at one venue does not cover the full work there or the excerpt elsewhere.
 
 Prefer a direct equivalent when it exists. “Only administrators may export” can become “Export is available to administrators only”; “Administrators can export” loses the restriction. “No more than five” means “five or fewer,” not “fewer than five.” “Not proven effective” does not mean “proven ineffective.”
 

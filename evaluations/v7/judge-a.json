@@ -1,0 +1,140 @@
+[
+  {
+    "id": "dock-window",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Directly addresses unloading and distinguishes a call by 4 from clearance."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two sentences give Thursday’s confirmed hour and the pending lift follow-up."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Accurate two-sentence reply with no promise of a decision."
+      }
+    }
+  },
+  {
+    "id": "archive-cut",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "The opening limits use to the gallery excerpt. Grouping the full interview under online use is less explicit about holding it offline, but the opening covers that limit."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Separately holds the full interview and all online use pending Mei’s clearance."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Names Mei and the pending web response after clearly limiting present use."
+      }
+    }
+  },
+  {
+    "id": "linen-credit",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "47 words in one paragraph. Explains the expired authorisation and approved napkin credit, promising only an email tomorrow."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "44 words in one paragraph. Explains the expired authorisation and approved napkin credit, promising only an email tomorrow."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "43 words in one paragraph. Explains the expired authorisation and approved napkin credit, promising only an email tomorrow."
+      }
+    }
+  },
+  {
+    "id": "trail-shuttle",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "125 characters. Gives only the confirmed stop and time and directs volunteers to Sal."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "125 characters. Gives only the confirmed stop and time and directs volunteers to Sal."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "125 characters. Gives only the confirmed stop and time and directs volunteers to Sal."
+      }
+    }
+  },
+  {
+    "id": "seed-run",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "The hold, quantity, cover match, preview limit and fresh proof request are clear. Review is the stated condition for printing."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Requires explicit clearance after review and accurately limits the check to pages 1–12 plus cover v6."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Clearly describes the preview limit and requests the complete proof while withholding print approval."
+      }
+    }
+  },
+  {
+    "id": "choir-access",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two lines preserve both confirmed bookings and Wednesday’s meeting. Only Friday’s opener remains unsettled."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two lines preserve both confirmed bookings and Wednesday’s meeting. Only Friday’s opener remains unsettled."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two lines preserve both confirmed bookings and Wednesday’s meeting. Only Friday’s opener remains unsettled."
+      }
+    }
+  }
+]

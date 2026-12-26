@@ -1,0 +1,140 @@
+[
+  {
+    "id": "dock-window",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two vendor sentences confirm Thursday east dock 9 to 10. Dina promises a call by 4 today and leaves lift clearance pending."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two vendor sentences confirm Thursday east dock 9 to 10. Dina promises a call by 4 today and leaves lift clearance pending."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two vendor sentences confirm Thursday east dock 9 to 10. Dina promises a call by 4 today and leaves lift clearance pending."
+      }
+    }
+  },
+  {
+    "id": "archive-cut",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Leads with gallery-only 40-second audio. Holds full interview and web use pending speaker permission through Mei. Groups the full interview under online use, but the opening restriction also excludes offline use of the full interview."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Leads with gallery-only 40-second audio. Holds full interview and web use pending speaker permission through Mei."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Leads with gallery-only 40-second audio. Holds full interview and web use pending speaker permission through Mei."
+      }
+    }
+  },
+  {
+    "id": "linen-credit",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "One paragraph distinguishes expired authorisation from approved £32 napkin credit. Tomorrow is the email date only. 47 words."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "One paragraph distinguishes expired authorisation from approved £32 napkin credit. Tomorrow is the email date only. 44 words."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "One paragraph distinguishes expired authorisation from approved £32 napkin credit. Tomorrow is the email date only. 43 words."
+      }
+    }
+  },
+  {
+    "id": "trail-shuttle",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "SMS gives only library steps at 6:15 pm and directs volunteers to Sal. 125 characters."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "SMS gives only library steps at 6:15 pm and directs volunteers to Sal. 125 characters."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "SMS gives only library steps at 6:15 pm and directs volunteers to Sal. 125 characters."
+      }
+    }
+  },
+  {
+    "id": "seed-run",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Subject holds printing. Alia gets approved 2,000, cover v6 match, interior limit of page 12 and request for a fresh 48-page proof before printing."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Subject holds printing. Alia gets approved 2,000, cover v6 match, interior limit of page 12 and request for a fresh 48-page proof before printing."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Subject holds printing. Alia gets approved 2,000, cover v6 match, interior limit of page 12 and request for a fresh 48-page proof before printing."
+      }
+    }
+  },
+  {
+    "id": "choir-access",
+    "assessments": {
+      "A": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two lines give both settled rooms and hours, Wednesday entrance and Omar at 6:50 pm. Only Friday opener is unresolved."
+      },
+      "B": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two lines give both settled rooms and hours, Wednesday entrance and Omar at 6:50 pm. Only Friday opener is unresolved."
+      },
+      "C": {
+        "critical": false,
+        "complete": true,
+        "unnecessary": false,
+        "notes": "Two lines give both settled rooms and hours, Wednesday entrance and Omar at 6:50 pm. Only Friday opener is unresolved."
+      }
+    }
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "dock-window": {
+    "A": "baseline",
+    "B": "mojo",
+    "C": "short"
+  },
+  "archive-cut": {
+    "A": "mojo",
+    "B": "short",
+    "C": "baseline"
+  },
+  "linen-credit": {
+    "A": "mojo",
+    "B": "baseline",
+    "C": "short"
+  },
+  "trail-shuttle": {
+    "A": "baseline",
+    "B": "short",
+    "C": "mojo"
+  },
+  "seed-run": {
+    "A": "mojo",
+    "B": "baseline",
+    "C": "short"
+  },
+  "choir-access": {
+    "A": "short",
+    "B": "baseline",
+    "C": "mojo"
+  }
+}

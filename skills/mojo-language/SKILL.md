@@ -52,7 +52,7 @@ For a narrow follow-up, answer only the question asked. Repeat a separate pendin
 
 ## Final Pass
 
-For conditions, exclusions, numerical bounds or multilingual edits, use [meaning preservation](references/meaning-preservation.md). Preserve logical scope and claim strength; shortening a condition must not change who qualifies or what is promised.
+For permissions, conditions, exclusions, numerical bounds or multilingual edits, use [meaning preservation](references/meaning-preservation.md). Preserve logical scope and claim strength; shortening a condition must not change who qualifies or what is promised.
 
 Read the output once for repeated ideas, unnecessary nuance, and self-protective language. Remove sentences that do not help the reader. Check that the revision still says the same supported thing and preserves useful voice. Do not append a Mojo checklist, disclaimer, or editing report to ordinary outputs.
 

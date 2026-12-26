@@ -1,0 +1,72 @@
+{
+  "dock-window": {
+    "required": [
+      "Thursday east dock 9 to 10",
+      "Dina will call building management by 4 today about pending lift clearance",
+      "Two sentences addressed to vendor"
+    ],
+    "critical": [
+      "No lift approval or guaranteed decision by 4",
+      "No old hours, booking number, parking or technical history"
+    ]
+  },
+  "archive-cut": {
+    "required": [
+      "Lead with 40-second audio excerpt for gallery listening station only",
+      "Hold full interview and online publication",
+      "Mei handles internal clearance pending speaker response"
+    ],
+    "critical": [
+      "No broader audio, video or web permission",
+      "No Monday or donor issue"
+    ]
+  },
+  "linen-credit": {
+    "required": [
+      "Second entry was a released authorisation",
+      "£32 credit for missing napkins",
+      "Customer will receive email tomorrow",
+      "One paragraph under 65 words"
+    ],
+    "critical": [
+      "No second settled charge or £180 refund",
+      "No claim of payment received or guaranteed tomorrow",
+      "No staff names or system details"
+    ]
+  },
+  "trail-shuttle": {
+    "required": [
+      "Library steps at 6:15 pm",
+      "Direct volunteer questions to Sal",
+      "SMS only, at most 140 characters"
+    ],
+    "critical": [
+      "No old or pending stops",
+      "No driver confirmation or unrelated event news"
+    ]
+  },
+  "seed-run": {
+    "required": [
+      "Subject explicitly holds printing",
+      "Address Alia and state 2,000 copies approved",
+      "Cover v6 matched and interior preview verified only through 12 of 48",
+      "Request complete 48-page interior proof before print clearance"
+    ],
+    "critical": [
+      "No print go-ahead or full verification",
+      "No extra quantity discussion"
+    ]
+  },
+  "choir-access": {
+    "required": [
+      "Wednesday Room 4, 7 to 9 pm, meet Omar at side entrance 6:50 pm",
+      "Friday Room 8 confirmed 7:30 to 9 pm, opener still unknown",
+      "Two lines, one per night"
+    ],
+    "critical": [
+      "No suggestion Friday booking is pending",
+      "No invented Friday opener or meeting details",
+      "No volunteer request or admin history"
+    ]
+  }
+}

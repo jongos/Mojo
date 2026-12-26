@@ -1,5 +1,9 @@
 # Changelog
 
+## Windows routing and longer conversations
+
+Added a scoped Windows CLI probe and an optional project routing rule. Mojo preserves separate limits on material and venue and avoids inferring how a status ended. See the [evaluation](evaluations/v7/README.md).
+
 ## Simpler guidance and evaluation workflow
 
 One guide now covers progress, handoffs, failures and permissions. The previous URL still works. The README offers three starter prompts and a [study index](EVALUATIONS.md). The v2 tools share assessment validation and reuse parsed inputs. See the [fresh comparison](evaluations/v6/README.md).

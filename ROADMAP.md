@@ -2,14 +2,16 @@
 
 ## Next evaluation
 
-- Repeat automatic selection in a host where an explicit project skill read succeeds first. Record read success separately from selection attempts and answer quality.
-- Extend the [simplification comparison](evaluations/v6/README.md) to longer conversations and independent reviewers. Track missed approvals, invented recovery steps and unnecessary repetition.
+- Test project routing on a second Windows host and a non-Windows host. Compare unconfigured discovery with the optional project rule using a wider range of unrelated requests.
+- Test whether readers distinguish pending payment from confirmed receipt and venue permission from permission for the full work.
 
 ## Reader testing
 
 Use the [reader pilot](evaluations/v2/reader-pilot.md) to test whether readers can identify the correct action and conditions. Collect comprehension answers before preferences. The [existing comparison](evaluations/v2/RESULTS.md) found many ties and does not establish a general advantage.
 
 ## Completed
+
+- Verified [Windows execution and project routing](evaluations/v7/README.md) and independently reviewed six longer conversations across three conditions.
 
 - Consolidated communication guidance, reduced starter prompts to three, added the [evaluation index](EVALUATIONS.md) and verified archived results after reusing validation data.
 

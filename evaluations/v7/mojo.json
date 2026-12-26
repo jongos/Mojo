@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dock-window",
+    "output": "The east dock is confirmed for Thursday from 9 to 10 am. We’re still waiting for permission to unload straight into the lift, and Dina will call the building manager by 4 pm today to follow up."
+  },
+  {
+    "id": "archive-cut",
+    "output": "You can use the approved 40-second audio excerpt at the gallery listening station only. Hold all online use, including the full interview, until Mei clears it. She’s waiting for the speaker’s permission."
+  },
+  {
+    "id": "linen-credit",
+    "output": "You were charged £180 once for linen hire. The second entry was a temporary authorisation that has since expired. We’ve approved a £32 credit for the six missing napkins and are checking whether it’s reached you. We’ll email you tomorrow even if we’re still waiting for confirmation."
+  },
+  {
+    "id": "trail-shuttle",
+    "output": "Please tell riders to board the festival shuttle at the library steps at 6:15 pm. Volunteers, contact Sal with any questions."
+  },
+  {
+    "id": "seed-run",
+    "output": "Subject: Hold printing — spring seed catalogue\n\nHi Alia,\n\nWe’ve approved 2,000 copies, but please hold off on printing until we’ve reviewed all 48 pages. We confirmed the cover matches v6 and could preview only pages 1–12 of the interior.\n\nCould you send a fresh interior proof with all 48 pages?\n\nThanks!"
+  },
+  {
+    "id": "choir-access",
+    "output": "Wednesday — Room 4, 7–9 pm. Meet Omar at the side entrance at 6:50 pm.\nFriday — Room 8, 7:30–9 pm. We’re still confirming who’ll open up."
+  }
+]

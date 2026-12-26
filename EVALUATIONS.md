@@ -1,9 +1,10 @@
 # Mojo evaluation index
 
-Start with the [simplification comparison](evaluations/v6/README.md) for the current skill. Each study retains its own inputs, limitations and results.
+Start with the [Windows and longer conversation checks](evaluations/v7/README.md) for the current skill. Each study retains its own inputs, limitations and results.
 
 | Question | Evidence |
 |---|---|
+| How did consolidation affect editing? | [Simplification comparison](evaluations/v6/README.md) |
 | Does a short answer stay on topic? | [Interrupted conversations and discovery](evaluations/v5/README.md) |
 | Which references did agents open? | [Selective loading and installation](evaluations/v4/README.md) |
 | Who proposed, approved or verified each action? | [Attribution and follow-up](evaluations/v3/RESULTS.md) |
